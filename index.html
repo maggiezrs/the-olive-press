@@ -1,45 +1,207 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#34432d">
-  <meta name="description" content="The Olive Press — freshly pressed marketing insights for curious marketers. Today's edition: Friday, November 27, 2026.">
-  <title>The Olive Press — November 27, 2026</title>
-  <style>
-    :root{--forest:#34432d;--olive:#697c40;--sage:#d7dec9;--cream:#f7f6f0;--paper:#fffefa;--ink:#292d28;--muted:#687064;--line:#e2e5dc;--gold:#d9a746;--shadow:0 12px 35px #26321a12;--serif:Georgia,"Times New Roman",serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.62 var(--sans)}a{color:var(--forest);text-underline-offset:3px}a:hover{color:var(--olive)}button,input{font:inherit}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d9a746;outline-offset:3px}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.masthead{background:var(--forest);color:#fff;padding:15px 0}.masthead-row{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;gap:11px;align-items:center;color:#fff;text-decoration:none;font-weight:750;letter-spacing:.025em}.olive-mark{width:31px;height:31px;border:1px solid #bdc99b;border-radius:50% 50% 50% 8%;transform:rotate(-28deg);display:grid;place-items:center;color:#e6eccf;font-family:var(--serif);font-size:16px}.topnote{font-size:13px;color:#d9dfce}.hero{background:var(--forest);color:#fff;padding:52px 0 46px}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:42px;align-items:end}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:750;color:#cbd6b4}.hero h1{font:500 clamp(42px,7vw,76px)/.98 var(--serif);letter-spacing:-.04em;margin:16px 0 14px}.tagline{font:italic 21px var(--serif);color:#e1e7d5;margin:0}.hero-summary{color:#e4e8de;max-width:590px;margin:25px 0 0;font-size:17px}.edition-card{border:1px solid #ffffff45;background:#ffffff0b;border-radius:16px;padding:20px 22px}.edition-card strong{display:block;font:22px var(--serif);font-weight:500}.edition-card span{font-size:13px;color:#d9dfce}.edition-meta{display:flex;align-items:center;gap:9px;margin-top:18px;font-size:13px;color:#d9dfce}.edition-meta i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#c4d29e}.jumpnav{background:var(--paper);border-bottom:1px solid var(--line)}.jumpnav .wrap{display:flex;gap:22px;overflow:auto;white-space:nowrap;padding:13px 0;font-size:13px}.jumpnav a{text-decoration:none;color:var(--muted)}.jumpnav a:hover{color:var(--forest)}main{padding:37px 0 80px}.section{margin:0 0 38px;scroll-margin-top:20px}.section-title{display:flex;gap:12px;align-items:center;margin:0 0 17px;font-size:13px;text-transform:uppercase;letter-spacing:.11em;color:var(--olive);font-weight:800}.section-title:after{content:"";height:1px;background:var(--line);flex:1}.brief-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.brief-card,.story,.panel,.calculator,.idea,.joke-card{background:var(--paper);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow)}.brief-card{padding:18px}.brief-no{color:var(--olive);font:italic 18px var(--serif)}.brief-card p{margin:8px 0 0;font-size:15px}.story-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(270px,.8fr);gap:19px;align-items:start}.stories{display:grid;gap:15px}.story{padding:23px 24px}.story-meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:12px}.pill{display:inline-flex;border-radius:99px;padding:3px 9px;background:#edf0e7;color:var(--forest);font-size:11px;font-weight:750;letter-spacing:.04em;text-transform:uppercase}.story h3{font:500 25px/1.16 var(--serif);letter-spacing:-.02em;margin:11px 0 14px}.story p{margin:9px 0;font-size:15px}.story b{color:var(--forest)}.try{border-left:3px solid var(--olive);padding:7px 0 7px 12px;margin-top:13px!important}.source{margin-top:14px!important;font-size:13px!important}.side-stack{display:grid;gap:15px}.panel{padding:19px}.panel h3{font:500 22px var(--serif);margin:0 0 10px}.panel p{font-size:14px;margin:8px 0}.timeline{width:100%;height:auto;display:block;margin:7px 0 4px}.legend{display:grid;gap:8px;margin-top:11px}.legend div{display:grid;grid-template-columns:13px 1fr;gap:8px;font-size:13px;line-height:1.4}.dot{width:9px;height:9px;border-radius:50%;margin-top:4px;background:var(--olive)}.dot.gold{background:var(--gold)}.dot.sage{background:#9dac7d}.small-note{color:var(--muted);font-size:12px!important}.calculator-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.calculator{padding:22px}.calculator h3{font:500 25px var(--serif);margin:0}.calculator-intro{color:var(--muted);font-size:14px;margin:6px 0 17px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field label{display:block;font-size:13px;font-weight:700;margin:0 0 5px}.field input{width:100%;border:1px solid #cbd1c2;border-radius:8px;background:#fff;padding:10px 11px;color:var(--ink)}.result{border-radius:10px;background:#eff2e9;padding:13px 15px;margin-top:16px}.result strong{font-size:17px;color:var(--forest)}.result p{margin:4px 0 0;font-size:13px}.chart-bars{display:flex;gap:8px;align-items:end;height:48px;margin-top:11px}.chart-bars i{display:block;background:var(--olive);border-radius:4px 4px 1px 1px;min-width:25px;flex:1;transition:height .2s}.chart-bars i:nth-child(2){background:#a6b38a}.chart-bars i:nth-child(3){background:var(--gold)}.chart-labels{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-top:3px}.joke-card{display:flex;align-items:center;gap:18px;padding:20px 23px;background:#f0f2e8}.joke-icon{font:28px var(--serif)}.joke-card p{margin:0;font:italic 20px/1.35 var(--serif)}.idea{padding:25px;background:linear-gradient(120deg,#eef1e7,#fffefa)}.idea h3{font:500 27px var(--serif);margin:0 0 10px}.idea p{margin:8px 0;font-size:15px}.action-box{padding:17px 19px;background:var(--forest);color:#fff;border-radius:14px;display:flex;justify-content:space-between;gap:25px;align-items:center}.action-box p{margin:3px 0 0;color:#e2e8d7;font-size:14px}.action-box strong{font:21px var(--serif)}.action-time{font-size:12px;white-space:nowrap;color:#d8e0c6}.footer{background:#eceee7;border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer a{color:var(--forest)}.noscript{padding:12px;background:#fff5d8}
-    @media(max-width:800px){.hero-grid,.story-grid{grid-template-columns:1fr}.edition-card{max-width:440px}.brief-grid{grid-template-columns:1fr}.side-stack{grid-template-columns:1fr 1fr}.calculator-grid{grid-template-columns:1fr}.hero{padding:40px 0 35px}.hero-summary{margin-top:19px}}
-    @media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}.masthead-row{align-items:flex-start;flex-direction:column;gap:5px}.side-stack{grid-template-columns:1fr}.story{padding:19px}.story h3{font-size:23px}.fields{grid-template-columns:1fr 1fr;gap:10px}.calculator{padding:18px}.joke-card{align-items:flex-start}.action-box{align-items:flex-start;flex-direction:column;gap:8px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#34432d">
+<title>THE OLIVE PRESS — FRIDAY, NOVEMBER 27, 2026</title>
+<style>
+:root{--forest:#34432d;--olive:#697c40;--sage:#d7dec9;--cream:#f7f6f0;--paper:#fffefa;--ink:#292d28;--muted:#687064;--line:#e2e5dc;--serif:Georgia,"Times New Roman",serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.7 var(--sans)}main{width:min(820px,calc(100% - 36px));margin:38px auto 70px;background:var(--paper);padding:clamp(24px,5vw,58px);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 35px #26321a12}p{margin:0 0 14px}h1,h2,h3,h4{color:var(--forest);font-family:var(--serif);line-height:1.2}h1{font-size:clamp(28px,5vw,42px);margin:27px 0 12px}h2{font-size:clamp(23px,4vw,31px);margin:32px 0 13px}h3{font-size:22px;margin:25px 0 10px}h4{font-size:19px;margin:20px 0 8px}a{color:var(--forest);text-underline-offset:3px;overflow-wrap:anywhere}strong{color:var(--forest)}figure{margin:12px 0 22px}.content-image{display:block;max-width:100%;height:auto;border-radius:10px;margin:0 auto}.favicon{width:24px;height:24px;vertical-align:middle}.table-wrap{overflow-x:auto;margin:18px 0}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;vertical-align:top;border:1px solid var(--line);padding:10px}th{background:#edf0e7;color:var(--forest)}@media(max-width:560px){main{width:100%;margin:0;padding:26px 20px;border:0;border-radius:0}body{font-size:15px}}
+</style>
 </head>
-<body>
-  <header class="masthead"><div class="wrap masthead-row"><a class="brand" href="#top"><span class="olive-mark" aria-hidden="true">O</span><span>THE OLIVE PRESS</span></a><span class="topnote">Freshly pressed marketing insights.</span></div></header>
-  <section class="hero" id="top"><div class="wrap hero-grid"><div><div class="eyebrow">The weekday marketing read</div><h1>Stay curious.<br>Grow thoughtfully.</h1><p class="tagline">Freshly pressed marketing insights.</p><p class="hero-summary">A quick, practical scan of the shifts shaping search, paid media and AI discovery—plus a couple of tools to help you decide what to do next.</p></div><aside class="edition-card"><strong>Friday, November 27, 2026</strong><span>Edition 01 · A five-minute read</span><div class="edition-meta"><i></i> Today’s signals, checked against original sources</div></aside></div></section>
-  <nav class="jumpnav" aria-label="Edition sections"><div class="wrap"><a href="#brief">60-second brief</a><a href="#brewing">What’s brewing</a><a href="#signals">Signal timeline</a><a href="#calculators">Calculators</a><a href="#idea">Idea to steal</a></div></nav>
-  <main class="wrap">
-    <section class="section" aria-labelledby="joke-title"><h2 class="section-title" id="joke-title">☕ First, a little laugh</h2><div class="joke-card"><span class="joke-icon" aria-hidden="true">☕</span><p>My attribution model and I are taking a break. It says we’ve been seeing other channels.</p></div></section>
-    <section class="section" id="brief"><h2 class="section-title">⚡ The 60-second brief</h2><div class="brief-grid"><article class="brief-card"><span class="brief-no">01</span><p><b>Google’s November core update finished Nov 24.</b> Start your post-update comparison now, but give it a full week of settled data before drawing conclusions.</p></article><article class="brief-card"><span class="brief-no">02</span><p><b>Ads are moving beside Bing’s AI Overviews.</b> Microsoft says eligible existing campaigns can appear there across markets except China; no separate campaign setup is required.</p></article><article class="brief-card"><span class="brief-no">03</span><p><b>ChatGPT Business Hub is open beyond the U.S. for eligible online services.</b> Canadian businesses can claim a listing and keep their information current; ad availability remains a separate eligibility question.</p></article></div></section>
-    <section class="section" id="brewing"><h2 class="section-title">📰 What’s brewing</h2><div class="story-grid"><div class="stories">
-      <article class="story"><div class="story-meta"><span class="pill">SEO &amp; AI search</span><span>Confirmed · Nov 24</span></div><h3>Google’s November core update is complete. Now comes the careful read.</h3><p><b>What happened:</b> Google’s Search Status Dashboard says the global, all-language rollout ran from Nov 10 to Nov 24. Google’s guidance is to wait until rollout completion and then allow at least a week of post-rollout data before evaluating changes in Search Console.</p><p><b>Why it matters:</b> Today is the first day after that one-week window. But Black Friday/Cyber Monday demand can distort comparisons, so a single traffic dip or spike is not a diagnosis.</p><p class="try"><b>Try this:</b> In Search Console, compare the latest 7 days with the prior 7 days and the same weekdays four weeks earlier. Segment by page type and query intent; annotate promotions and seasonality before changing content.</p><p class="source"><b>Source:</b> <a href="https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc" target="_blank" rel="noopener">Google Search Status Dashboard — November 2026 core update</a> · <a href="https://developers.google.com/search/docs/ranking/stay-informed" target="_blank" rel="noopener">Google’s update monitoring guidance</a></p></article>
-      <article class="story"><div class="story-meta"><span class="pill">Microsoft Advertising</span><span>Official · Nov 19</span></div><h3>Bing AI Overviews become another place existing campaigns can show.</h3><p><b>What happened:</b> Microsoft says ads can appear beside AI Overviews on Bing in every market except China. It says there’s no separate setup; existing campaign types, including Performance Max and AI Max, can serve in AI experiences.</p><p><b>Why it matters:</b> A conversational answer can reveal needs a short keyword misses. For advertisers, eligibility and control may be broader than visibility into the exact placement or query path.</p><p class="try"><b>Try this:</b> Review query themes, feed quality, location coverage and landing-page usefulness. In your reporting, keep AI-surface performance as a hypothesis until placement-level reporting is verified in your account.</p><p class="source"><b>Source:</b> <a href="https://learninglab.about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november" target="_blank" rel="noopener">Microsoft Advertising — What’s new this November</a> · Nov 19, 2026</p></article>
-      <article class="story"><div class="story-meta"><span class="pill">ChatGPT discovery</span><span>Official · Nov 19 update</span></div><h3>Canadian online services can now claim a business listing in ChatGPT.</h3><p><b>What happened:</b> OpenAI introduced Businesses in ChatGPT in beta on Nov 10. Its Nov 19 update made ecommerce and online-service businesses outside the U.S. eligible to claim their business and publish agents. Business Hub lets eligible companies maintain details and view engagement insights.</p><p><b>Why it matters:</b> Accurate, complete business information is becoming part of discovery hygiene. A listing is not the same thing as a guaranteed citation, recommendation or paid placement.</p><p class="try"><b>Try this:</b> Check whether your business is eligible, claim the profile if appropriate, and make the name, service area, pricing and canonical website consistent with your own site. Record referral visits separately from branded search.</p><p class="source"><b>Source:</b> <a href="https://openai.com/index/introducing-businesses-chatgpt/" target="_blank" rel="noopener">OpenAI — Introducing Businesses in ChatGPT</a> · Nov 10, updated Nov 19, 2026</p></article>
-      <article class="story"><div class="story-meta"><span class="pill">Meta Ads</span><span>Policy watch · Nov 10</span></div><h3>Meta paused its revised advertising terms. Existing terms remain in effect.</h3><p><b>What happened:</b> Meta paused updates to its Commercial Terms, Product Catalogue Terms, Self-serve Ad Terms and Ad Creative Generative AI Terms that had been planned for Nov 20. The company said it would continue engaging with stakeholders; there is no replacement effective date in the cited announcement.</p><p><b>Why it matters:</b> Teams that rushed to make changes for a Nov 20 deadline can avoid unnecessary implementation work, while still keeping an eye out for a revised notice.</p><p class="try"><b>Try this:</b> Keep the current terms in your vendor/policy log, remove any scheduled changes tied only to the paused date, and assign one person to check Meta’s official terms page for a new notice.</p><p class="source"><b>Source:</b> <a href="https://www.searchenginejournal.com/meta-pauses-updated-business-ad-terms/596493/" target="_blank" rel="noopener">Search Engine Journal — Meta pauses updated business and ad terms</a> · Nov 10, 2026</p></article>
-      </div><aside class="side-stack" id="signals"><section class="panel"><h3>Update timeline</h3><p>Four verified moments, plotted by date—not by impact.</p><svg class="timeline" viewBox="0 0 300 190" role="img" aria-labelledby="timelineTitle timelineDesc"><title id="timelineTitle">Marketing update timeline, November 2026</title><desc id="timelineDesc">Google core update ran November 10 to 24. OpenAI announced Business Hub November 10 and expanded eligibility November 19. Microsoft announced Bing AI Overview ads November 19. Meta paused terms updates November 10.</desc><line x1="32" y1="147" x2="280" y2="147" stroke="#cfd5c6" stroke-width="2"/><line x1="68" y1="139" x2="68" y2="67" stroke="#697c40" stroke-width="3"/><line x1="211" y1="139" x2="211" y2="42" stroke="#d9a746" stroke-width="3"/><line x1="68" y1="151" x2="168" y2="151" stroke="#697c40" stroke-width="6" stroke-linecap="round"/><circle cx="68" cy="147" r="6" fill="#697c40"/><circle cx="211" cy="147" r="6" fill="#d9a746"/><text x="47" y="170" fill="#687064" font-size="11">Nov 10</text><text x="190" y="170" fill="#687064" font-size="11">Nov 19</text><text x="250" y="170" fill="#687064" font-size="11">Nov 24</text><text x="79" y="66" fill="#34432d" font-size="11" font-weight="700">Google core</text><text x="79" y="81" fill="#687064" font-size="10">rollout begins</text><text x="221" y="43" fill="#34432d" font-size="11" font-weight="700">New surfaces</text><text x="221" y="58" fill="#687064" font-size="10">Microsoft + OpenAI</text><text x="179" y="119" fill="#687064" font-size="10">Google completes</text></svg><div class="legend"><div><i class="dot"></i><span><b>Nov 10–24</b> · Google core update rollout</span></div><div><i class="dot gold"></i><span><b>Nov 19</b> · Bing AI Overview ads announced</span></div><div><i class="dot sage"></i><span><b>Nov 19</b> · ChatGPT Business Hub eligibility expands</span></div></div><p class="small-note">This timeline marks announcement and rollout dates; it does not compare reach or performance.</p></section><section class="panel"><h3>On the radar</h3><p>Today is Black Friday. Expect noisy year-over-year comparisons across retail and paid media. Separate offer effects, auction pressure and site conversion changes before calling a channel winner.</p><p class="small-note">No fresh, independently verified TikTok or LinkedIn Ads change stood out for this edition.</p></section></aside></div></section>
-    <section class="section" id="calculators"><h2 class="section-title">🧮 Two quick decision tools</h2><div class="calculator-grid">
-      <section class="calculator" aria-labelledby="budget-title"><h3 id="budget-title">Budget pacing check</h3><p class="calculator-intro">Estimate your daily spend pace and what’s left. This is arithmetic, not a platform forecast.</p><div class="fields"><div class="field"><label for="budget">Monthly budget (CAD)</label><input id="budget" type="number" min="0" step="100" value="12000"></div><div class="field"><label for="spent">Spent so far (CAD)</label><input id="spent" type="number" min="0" step="50" value="7600"></div><div class="field"><label for="daysElapsed">Days elapsed</label><input id="daysElapsed" type="number" min="1" max="31" value="20"></div><div class="field"><label for="daysMonth">Days in period</label><input id="daysMonth" type="number" min="1" max="31" value="30"></div></div><div class="result" aria-live="polite"><strong id="paceResult">—</strong><p id="paceDetail">Enter your budget and spend.</p><div class="chart-bars" aria-hidden="true"><i id="spentBar" style="height:30%"></i><i id="timeBar" style="height:30%"></i><i id="projectBar" style="height:30%"></i></div><div class="chart-labels"><span>Spend</span><span>Time</span><span>Projected spend</span></div></div></section>
-      <section class="calculator" aria-labelledby="lift-title"><h3 id="lift-title">Incremental CPA check</h3><p class="calculator-intro">Compare platform-attributed conversions with estimated additional conversions from a holdout or lift test.</p><div class="fields"><div class="field"><label for="mediaSpend">Campaign spend (CAD)</label><input id="mediaSpend" type="number" min="0" step="100" value="10000"></div><div class="field"><label for="reported">Attributed conversions</label><input id="reported" type="number" min="0" step="1" value="150"></div><div class="field"><label for="incremental">Estimated incremental conversions</label><input id="incremental" type="number" min="0" step="1" value="50"></div><div class="field"><label for="targetCpa">Target CPA (CAD)</label><input id="targetCpa" type="number" min="0" step="1" value="150"></div></div><div class="result" aria-live="polite"><strong id="liftResult">—</strong><p id="liftDetail">Enter campaign results.</p><div class="chart-bars" aria-hidden="true"><i id="reportedBar" style="height:30%"></i><i id="incrementalBar" style="height:30%"></i><i id="targetBar" style="height:30%"></i></div><div class="chart-labels"><span>Reported</span><span>Incremental</span><span>Target efficiency</span></div></div></section>
-      </div><noscript><p class="noscript">The calculators need JavaScript enabled. The stories and source links remain available above.</p></noscript></section>
-    <section class="section" id="idea"><h2 class="section-title">💡 The idea to steal</h2><article class="idea"><h3>Use one “discovery-to-decision” QA pass for AI placements.</h3><p>Microsoft’s new Bing placement and OpenAI’s expanded business profiles point to the same practical job: make sure your information still makes sense when a person arrives from a conversational answer, not just a keyword click.</p><p><b>Adapt it:</b> Pick one high-value offer. Search it as a question in Bing and ChatGPT; note the facts surfaced, the questions left unanswered, and whether your landing page resolves them. Fix factual gaps on your owned pages first. Then tag any paid test separately so assisted discovery isn’t mistaken for incremental demand.</p><p class="small-note">This is an editorial recommendation based on the announcements above, not a claim that the placements have equivalent reach or reporting.</p></article></section>
-    <section class="section"><h2 class="section-title">🌱 One thing to try today</h2><div class="action-box"><div><strong>Make a one-page holiday comparison note.</strong><p>Annotate the promotion, audience, landing-page change and conversion lag beside your latest channel report. It will make next week’s “what changed?” discussion much clearer.</p></div><span class="action-time">10–15 minutes</span></div></section>
-    <section class="section" id="archive"><h2 class="section-title">📚 Edition archive</h2><div class="panel"><p><b>November 27, 2026</b> · <a href="editions/2026-11-27.html">Open this edition’s permanent link</a></p><p class="small-note">New weekday editions will be added here so each email can link straight to its issue.</p></div></section>
-  </main>
-  <footer class="footer"><div class="wrap footer-row"><span><b>The Olive Press</b> · Stay curious. Think creatively. Grow thoughtfully.</span><span>Sources open in a new tab. Prepared for Friday, November 27, 2026.</span></div></footer>
-  <script>
-    const $=id=>document.getElementById(id), n=id=>Math.max(0,Number($(id).value)||0), money=v=>new Intl.NumberFormat('en-CA',{style:'currency',currency:'CAD',maximumFractionDigits:0}).format(v);
-    function pacing(){let b=n('budget'),s=n('spent'),e=n('daysElapsed'),d=Math.max(1,n('daysMonth'));if(!b||!e){$('paceResult').textContent='Add a budget and elapsed days';return}let daily=s/e,remaining=Math.max(0,b-s),need=remaining/Math.max(1,d-e),project=daily*d,pace=s/b*100; $('paceResult').textContent=`${pace.toFixed(0)}% of budget spent`; $('paceDetail').textContent=`At ${money(daily)}/day, projected period spend is ${money(project)}. ${money(remaining)} remains; to use the full budget, average ${money(need)}/day over ${Math.max(0,d-e)} remaining days.`; $('spentBar').style.height=Math.min(100,pace)+'%'; $('timeBar').style.height=Math.min(100,e/d*100)+'%'; $('projectBar').style.height=Math.min(100,project/b*100)+'%'}
-    function lift(){let spend=n('mediaSpend'),rep=n('reported'),inc=n('incremental'),target=n('targetCpa'),reportedCpa=rep?spend/rep:0,incCpa=inc?spend/inc:0,efficient=target?Math.min(100,target/incCpa*100):0;$('liftResult').textContent=`Reported CPA ${money(reportedCpa)} · incremental CPA ${inc?money(incCpa):'—'}`;$('liftDetail').textContent=inc?`The lift estimate is ${inc} additional conversions. Incremental CPA is ${incCpa<=target?'within':'above'} your ${money(target)} target. Attributed totals alone cannot show how many outcomes the campaign caused.`:'No incremental conversions entered, so incremental CPA cannot be calculated.';$('reportedBar').style.height=Math.max(5,Math.min(100,rep?spend/rep/(target||1)*100:0))+'%';$('incrementalBar').style.height=Math.max(5,Math.min(100,inc?spend/inc/(target||1)*100:0))+'%';$('targetBar').style.height=Math.max(5,Math.min(100,efficient))+'%'}
-    ['budget','spent','daysElapsed','daysMonth'].forEach(id=>$(id).addEventListener('input',pacing));['mediaSpend','reported','incremental','targetCpa'].forEach(id=>$(id).addEventListener('input',lift));pacing();lift();
-  </script>
-</body>
+<body><main class="newsletter"><p>THE DAILY EDIT · MARKETING INTELLIGENCE</p>
+<h1><strong>🫒 THE OLIVE PRESS</strong></h1>
+<p><em>Freshly pressed marketing insights.</em></p>
+<p>FRIDAY, NOVEMBER 27, 2026 · BLACK FRIDAY EDITION</p>
+<p>8-minute read</p>
+<p>&#x20;Gmail sent</p>
+<h2><strong>☕ First, a Little Laugh</strong></h2>
+<p>My dashboard asked for a holiday. I said it could take a break as soon as attribution agreed with itself.</p>
+<h2><strong>⚡ The 60-Second Brief</strong></h2>
+<h1><strong>01</strong></h1>
+<p><strong>Your next website visitor might be an AI agent.</strong></p>
+<p>Cloudflare introduces a new way for AI agents to search website content directly.</p>
+<h1><strong>02</strong></h1>
+<p><strong>ChatGPT advertising measurement is evolving.</strong></p>
+<p>OpenAI's measurement partner integrations offer additional ways to evaluate advertising performance.</p>
+<h1><strong>03</strong></h1>
+<p><strong>116% more completed registrations.</strong></p>
+<p>A TikTok education marketing case study demonstrates the potential value of optimizing beyond initial leads.</p>
+<p>01 / MARKETING TRENDS</p>
+<h2><strong>📈 Your website's next audience might not be human</strong></h2>
+<p>November 25, 2026 · Confirmed product announcement</p>
+<p><strong>What happened:</strong> Cloudflare introduced Search for Agents, a feature that automatically indexes website content and makes it searchable through an endpoint that AI agents can discover. It is available to Cloudflare customers, including free-tier customers within usage limits.&#x20;</p>
+<figure><a href="https://www.google.com/s2/favicons?domain=https://blog.cloudflare.com&amp;sz=32" target="_blank" rel="noopener">image</a></figure>
+<p>Cloudflare Blog+1</p>
+<p><strong>Why it matters:</strong> Traditional SEO focuses heavily on attracting human visitors. As AI-assisted discovery evolves, marketers also need to consider how machines retrieve and interpret their content.</p>
+<p>For education marketers, accurate program descriptions, tuition, prerequisites and application deadlines could become increasingly important in AI-assisted decision-making.</p>
+<p><strong>Try this:</strong> Audit one program landing page. Can its most important information be easily extracted without navigating several pages or opening a brochure?</p>
+<p>This technology does not guarantee inclusion in AI-generated recommendations.</p>
+<p><a href="https://blog.cloudflare.com/search-for-agents/?utm_source=chatgpt.com" target="_blank" rel="noopener">Cloudflare official announcement</a> · <a href="https://ppc.land/cloudflare-opens-a-search-box-for-ai-agents-as-iab-europe-maps-the-agentic-web/?utm_source=chatgpt.com" target="_blank" rel="noopener">PPC Land coverage, November 27</a></p>
+<p>02 / PLATFORM WATCH</p>
+<h2><strong>📡 Microsoft Advertising improves AI Max reporting</strong></h2>
+<p>November 16, 2026 · Recent development worth revisiting</p>
+<p><strong>What happened:</strong> Microsoft Advertising introduced reporting improvements for search terms and dynamic targets, including a report connecting search queries with landing pages for AI Max campaigns, according to Search Engine Land.&#x20;</p>
+<figure><a href="https://www.google.com/s2/favicons?domain=https://searchengineland.com&amp;sz=32" target="_blank" rel="noopener">image</a></figure>
+<p>searchengineland.com</p>
+<p><strong>Why it matters:</strong> When AI has more control over matching search queries with landing pages, advertisers need visibility into where potential customers are being directed.</p>
+<p>A campaign might generate inexpensive traffic while sending prospective students to pages that don't adequately address their needs.</p>
+<p><strong>Try this:</strong> Review search-query-to-landing-page alignment and evaluate whether those visitors ultimately complete applications or registrations.</p>
+<p><a href="https://searchengineland.com/microsoft-advertising-adds-ai-max-landing-page-insights-502185?utm_source=chatgpt.com" target="_blank" rel="noopener">Search Engine Land coverage</a></p>
+<p>Independent trade reporting; the primary announcement was not separately verified today.</p>
+<p>03 / EMERGING ADVERTISING OPPORTUNITIES</p>
+<h2><strong>🤖 ChatGPT Ads Radar</strong></h2>
+<h3><strong>Measurement is becoming more sophisticated</strong></h3>
+<p>Official documentation updated approximately November 22, 2026</p>
+<p><strong>What happened:</strong> OpenAI's measurement partner documentation describes integrations that can support conversion tracking, attribution, spend reporting and incrementality measurement, depending on the partner.&#x20;</p>
+<figure><a href="https://www.google.com/s2/favicons?domain=https://help.openai.com&amp;sz=32" target="_blank" rel="noopener">image</a></figure>
+<p>OpenAI Help Center</p>
+<p><strong>Why it matters:</strong> As conversational advertising matures, the important question becomes whether advertising generates additional customers who would not otherwise have converted.</p>
+<p><strong>Attribution</strong></p>
+<p>Which conversions received advertising credit?</p>
+<p><strong>Incrementality</strong></p>
+<p>How many additional conversions did advertising actually generate?</p>
+<p>Illustrative example:</p>
+<p>Control</p>
+<p><strong>80</strong></p>
+<p>Exposed</p>
+<p><strong>100</strong></p>
+<h1><strong>+20 incremental conversions</strong></h1>
+<p>Hypothetical comparable groups, not actual ChatGPT Ads results.</p>
+<p><strong>Try this:</strong> Before exploring ChatGPT advertising, define the conversion that matters most to your organization. Ask prospective measurement partners how they distinguish attributed conversions from incremental business results.</p>
+<p>Canadian advertiser eligibility and partner availability should be checked separately.</p>
+<p><a href="https://help.openai.com/en/articles/20001416-set-up-measurement-partner-integrations?utm_source=chatgpt.com" target="_blank" rel="noopener">OpenAI — Measurement Partner Integrations</a></p>
+<p>04 / TECHNOLOGY &amp; STRATEGY</p>
+<h2><strong>🧠 AI &amp; Paid Media</strong></h2>
+<h3><strong>How can your Google Search ads appear in AI Mode and AI Overviews?</strong></h3>
+<p>Technical deep dive · Official documentation reviewed November 27</p>
+<p>This is an important area to understand as Google evolves from traditional keyword-based search toward more conversational experiences.</p>
+<p>Conceptual illustration, not an actual Google screenshot.</p>
+<p><strong>How does it work?</strong></p>
+<p>According to Google's official documentation, existing Search, Shopping and Performance Max campaigns can automatically participate in eligible AI search advertising auctions. Advertisers do not need a separate campaign or budget specifically for these experiences.&#x20;</p>
+<figure><a href="https://www.google.com/s2/favicons?domain=https://support.google.com&amp;sz=32" target="_blank" rel="noopener">image</a></figure>
+<p>Google Ads Help</p>
+<div class="table-wrap"><table><thead><tr><th>Question</th><th>What you need to know</th></tr></thead><tbody><tr><td>Do I need a new campaign?</td><td>No, eligible existing campaigns can participate.</td></tr><tr><td>Can I guarantee placement?</td><td>No. Eligibility does not guarantee delivery.</td></tr><tr><td>Do existing controls apply?</td><td>Guardrails such as negative keywords and asset pinning continue to apply.</td></tr><tr><td>Can I isolate AI placement performance?</td><td>Google includes these metrics in aggregate campaign reporting.</td></tr><tr><td>Is it available in Canada?</td><td>Exact Canadian availability for each surface was not independently verified today.</td></tr></tbody></table></div>
+<h3><strong>What does this mean for campaign performance?</strong></h3>
+<p>The opportunity is to connect with customers during more complex research and consideration journeys.</p>
+<p>For example, someone searching for <em>professional development courses</em> may have a different level of intent from someone asking <em>how can I transition into a management role while working full-time?</em></p>
+<p>AI-assisted search could help advertisers reach these more nuanced needs. However, it does not automatically mean better conversion rates or lower acquisition costs.</p>
+<p><strong>Business-first recommendation:</strong> Test improvements to landing-page relevance and campaign matching, then evaluate qualified leads, completed registrations and acquisition costs. Don't attribute any improvement specifically to AI placements without supporting evidence.</p>
+<p><a href="https://support.google.com/google-ads/answer/18826097?hl=en&amp;utm_source=chatgpt.com" target="_blank" rel="noopener">Google Ads — Ads in AI-powered search experiences</a></p>
+<p>05 / INSPIRATION LAB</p>
+<h2><strong>🔬 How Merit America optimized for registrations instead of leads</strong></h2>
+<p>November 9, 2026 · Real education marketing case study</p>
+<figure><a href="https://images.openai.com/static-rsc-4/FL2rDhG_-AXDqEafH5D90u1UOyRz-2qXIQkhxG0aHGmHFlua0JfmHb28jexu-ZBtVxI2nZ9FULcUmE_ds51tA1x5EceFohTeqxX4dlcRkX0wpgOgIomErCCYTvcun4urjhR_BPAjVG1OYdumBe_X_1Xapr9N7WOa6m1g4JqSWLE?purpose=inline" target="_blank" rel="noopener">How It Works - Merit America</a></figure>
+<p><strong>Organization:</strong> Merit America</p>
+<p><strong>Industry:</strong> Career training and professional education</p>
+<p><strong>Platform:</strong> TikTok Ads</p>
+<p><strong>Technique:</strong> Deep Funnel Optimization</p>
+<p><strong>What happened:</strong> Merit America used TikTok's automated lead generation capabilities and deeper conversion signals to focus on prospective learners who were more likely to complete registrations.</p>
+<p>TikTok reported the following results.&#x20;</p>
+<figure><a href="https://www.google.com/s2/favicons?domain=https://ads.tiktok.com&amp;sz=32" target="_blank" rel="noopener">image</a></figure>
+<p>Marketing &amp; Advertising Success Stories+1</p>
+<h1><strong>+116%</strong></h1>
+<p>Completed registrations</p>
+<h1><strong>−45%</strong></h1>
+<p>Cost per application</p>
+<h1><strong>−76%</strong></h1>
+<p>Cost per registration</p>
+<p>Platform-reported outcomes; not independently audited or guaranteed to be reproducible.</p>
+<p><strong>Why it matters:</strong> Advertising algorithms learn from the conversion signals we provide. If the system is rewarded for generating inquiries, it may become very good at finding people who submit inquiries — not necessarily people who enrol.</p>
+<p>Optimize toward the deepest reliable business signal.</p>
+<p><strong>Try this:</strong> Map the journey from initial inquiry to registration. Determine which conversion events can be reliably and appropriately shared with advertising platforms.</p>
+<p><a href="https://ads.tiktok.com/business/en-US/inspiration/industry/Education?utm_source=chatgpt.com" target="_blank" rel="noopener">Official TikTok education case studies</a> · <a href="https://masterphub.io/he/merit-america-tiktok-deep-funnel-optimization-case-study-he?utm_source=chatgpt.com" target="_blank" rel="noopener">November 22 case-study analysis</a></p>
+<p>06 / HIGHER EDUCATION MARKETING</p>
+<h2><strong>🌍 Black Friday isn't just for retail</strong></h2>
+<p>November 18 announcement · Promotion begins November 27</p>
+<p><strong>What happened:</strong> The Linux Foundation announced a Black Friday promotion offering savings of up to 65% on training and certifications, running from November 27 through December 4.&#x20;</p>
+<figure><a href="https://www.google.com/s2/favicons?domain=https://www.linuxfoundation.org&amp;sz=32" target="_blank" rel="noopener">image</a></figure>
+<p>linuxfoundation.org</p>
+<p><strong>Why it matters:</strong> Professional education also competes for consumer attention during major shopping periods. But educational institutions don't necessarily need to compete through discounts.</p>
+<p>Career relevance, professional credibility, flexible schedules and long-term value can be equally important messaging considerations.</p>
+<p><strong>Try this:</strong> Test a value-led campaign emphasizing the career benefits of a program rather than relying solely on price or urgency.</p>
+<p><a href="https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026?utm_source=chatgpt.com" target="_blank" rel="noopener">Linux Foundation November newsletter</a></p>
+<p>07 / YOUR DAILY PROFESSIONAL DEVELOPMENT</p>
+<h2><strong>🎯 Best Ad Practice</strong></h2>
+<p><em>Build your expertise. One feature at a time.</em></p>
+<figure><a href="https://images.openai.com/static-rsc-4/BUZdt5s6fd9GgNTFf-PBZYlRzvL7JcCa_4f59Sr9NiE5QnLmL_LRfY4YIpWWgPC9YcQpMezghwV_4umB_PGz0deR7R-xF5m-VgiHa0v2SGkAEi1NY9edo1QGwoAF5d_sJgiXGAK7yh4EE0Y3c72vVyJMttfQua8EYQcXogOeIEU?purpose=inline" target="_blank" rel="noopener">Official Google Ads &amp; Commerce news and updates | Google Blog</a></figure>
+<p><strong>GOOGLE ADS</strong></p>
+<h2><strong>1. Custom Campaign Experiments</strong></h2>
+<p>Focus: Testing, bidding and business growth</p>
+<p><strong>What it is:</strong> A controlled way to evaluate changes against your existing campaign before implementing them permanently.</p>
+<p><strong>How it works:</strong> Google divides eligible traffic and budget between the original campaign and the experiment, allowing you to compare their performance.</p>
+<p><strong>How to set it up:</strong> Navigate to Campaigns → Experiments → Custom. Select an eligible active campaign, choose the variable to test, define success metrics and schedule the experiment. Keep other campaign changes stable during the test.</p>
+<p><strong>When to use it:</strong> Before implementing a significant change to bidding, keyword matching or other supported campaign settings.</p>
+<p><strong>When not to use it:</strong> When conversion volume is too low to produce meaningful evidence or the campaign is about to end.</p>
+<p><strong>Business impact:</strong> Evaluate whether the new strategy generates more paid registrations at an acceptable acquisition cost. Allow for conversion delays and statistical uncertainty before scaling.</p>
+<p><a href="https://support.google.com/google-ads/answer/6261395/set-up-a-campaign-experiment?utm_source=chatgpt.com" target="_blank" rel="noopener">Official Google Ads setup instructions</a></p>
+<figure><a href="https://images.openai.com/static-rsc-4/Hqf0b_YCchWRpy4ce7CXpNeD_fT6J-kXP4QStufYUZXuTH5_Vg4YfuM0DwHyqWVhndsIMvkprHhTgNlSj8JtBHWoWnX5Ej0rCGEQluGUPs9t_lknyOL6B3uxJ9vU8RLOBTMS_YgcvbDvTHe2bLBuYHELUnbwV0moi50Ao14Kn1M?purpose=inline" target="_blank" rel="noopener">Jiachen (Amber) Liu - AI for Science, AI Co-Scientist &amp; Research Infrastructure Researcher</a></figure>
+<p><strong>META ADS</strong></p>
+<h2><strong>2. A/B Testing</strong></h2>
+<p>Focus: Creative strategy and customer motivation</p>
+<p><strong>What it is:</strong> A structured testing feature that compares advertising strategies across comparable audience groups.</p>
+<p><strong>How to set it up:</strong> Use the A/B testing feature in Meta Ads Manager. Choose a variable such as creative, audience or placement, establish your budget and duration, and define your evaluation metric. Exact interface labels may vary.</p>
+<p><strong>A test worth running:</strong></p>
+<figure><a href="https://images.openai.com/static-rsc-4/rPZRZhqtFaPwn8xhZhguaLgsJeyqr_cKPdRdBKF6Y_NvYOnP0xioaGnIaoFQoHfU9sykHgUZptsmLnYlDuBqcUxCl8hr5FCo7yfJhQiOr0uzS7LljCDfkYguxNtVkvD1hlCK4oKozOCrGnvK_BWYcuKSuUDOhrL0wWdyo65NRAc?purpose=inline" target="_blank" rel="noopener">Competencias de Liderazgo en el Contexto de Estilos y Habilidades</a></figure>
+<p>CREATIVE A</p>
+<p><strong>Advance your career</strong></p>
+<p>Career aspiration</p>
+<figure><a href="https://images.openai.com/static-rsc-4/JtPpiJAWhwRG0Cgj5xx5EdzKYxMaDjrp6G5BYS6n1f0f7PuPhvmNEREdgXdk9Dx7mdHHimX6_sTLGivKc4krtRD6F-mp7XDhtY2FsWxS4kGUZ4bYJvEkGualACU9EWzJoPFXCV0T_A7mOeYBxAuceG_FXHK7LW4BMEFk_SukpU0?purpose=inline" target="_blank" rel="noopener">Studiare online mentre si lavora: crescere professionalmente senza fermarsi | Università Telematiche Pegaso - Mercatorum - San Raffaele</a></figure>
+<p>CREATIVE B</p>
+<p><strong>Learn on your schedule</strong></p>
+<p>Convenience and flexibility</p>
+<p>Illustrative creative concepts.</p>
+<p><strong>Business impact:</strong> Discover which motivation attracts people who are more likely to enrol, rather than simply identifying which advertisement receives more clicks.</p>
+<p>Avoid declaring a winner from a small number of conversions.</p>
+<p><a href="https://fr-ca.facebook.com/business/measurement/ab-testing?utm_source=chatgpt.com" target="_blank" rel="noopener">Meta — Official A/B testing guidance</a></p>
+<figure><a href="https://images.openai.com/static-rsc-4/OhG1MlqvLpxAiARe4Z9Rh138okI-8qTU6u_eFtQVm3lysKqvTC4_KZoKmSJp0P2FrA2kije62subsl8wupdaPrtzlIJVHzs11DG9L287pKEONPY0kF8SEZBgJF1vRJSaF13cznSMpipAz9InQBVHx2MHqMza0szbSZ597uggTik?purpose=inline" target="_blank" rel="noopener">Team — Good Capital</a></figure>
+<p><strong>LINKEDIN ADS</strong></p>
+<h2><strong>3. Conversion Tracking</strong></h2>
+<p>Focus: Connecting paid media with organizational outcomes</p>
+<p><strong>What it is:</strong> A measurement feature that connects advertising interactions with valuable actions through website tags, Conversions API or supported offline data sources.</p>
+<p><strong>How to set it up:</strong> Navigate to Campaign Manager → Measure → Conversion tracking → Create conversion. Select your data source, define the conversion event and value, choose attribution windows, associate relevant ad sets and verify that the event is recording.</p>
+<p><strong>When to use it:</strong> Particularly valuable for professional education campaigns where the journey from initial interest to enrolment may take weeks or months.</p>
+<p><strong>Business impact:</strong> Use permitted CRM and registration data to determine whether LinkedIn is generating qualified applicants and paying students.</p>
+<p>Compare platform attribution with actual CRM outcomes, and ensure sensitive information is not transmitted.</p>
+<p><a href="https://www.linkedin.com/help/lms/answer/a9655198?utm_source=chatgpt.com" target="_blank" rel="noopener">LinkedIn — Official conversion setup instructions</a></p>
+<h2><strong>💡 The Idea to Steal</strong></h2>
+<p><strong>Stop teaching your advertising algorithms to find the wrong customers.</strong></p>
+<p>Borrow Merit America's deeper-funnel approach. If your ultimate goal is registrations, investigate whether your campaigns can optimize toward completed applications or another reliable signal of enrolment intent.</p>
+<p>Sometimes the best campaign improvement isn't a new creative, audience or bidding strategy. It's giving the algorithm a better definition of success.</p>
+<h2><strong>🌱 One Thing to Try Today</strong></h2>
+<p><strong>Design a business-first campaign experiment.</strong></p>
+<p>INTERACTIVE EXPERIMENT CALCULATOR · 15 MINUTES</p>
+<p><strong>What would a meaningful improvement look like?</strong></p>
+<p>Advertising spend per test group ($)</p>
+<p>Control registrations</p>
+<p>Experiment registrations</p>
+<p>Original cost per registration</p>
+<h1><strong>$250.00</strong></h1>
+<p>Experiment cost per registration</p>
+<h1><strong>$200.00</strong></h1>
+<p>Control</p>
+<p><strong>$250.00</strong></p>
+<p>Experiment</p>
+<p><strong>$200.00</strong></p>
+<h1><strong>-20.0%</strong></h1>
+<p>Change in cost per registration</p>
+<p>At the same advertising spend, the experiment produces 5 additional registrations.</p>
+<p>Illustrative calculator. Equal spend is assumed; results do not establish statistical significance or causality.</p>
+<p>Use this exercise to define a meaningful improvement threshold before launching your next experiment. Your hypothesis should connect a campaign change to an actual business objective.</p>
+<p>BEHIND THE PRESS</p>
+<h1><strong>10</strong></h1>
+<p>Distinct source pages substantively used</p>
+<h1><strong>6</strong></h1>
+<p>Curated stories and technical insights</p>
+<p>Today's research fell short of the aspirational 50-source target. Older developments and established technical guidance have been clearly identified. Independent corroboration was limited, and no fresh verified Meta or LinkedIn algorithm changes were selected. Rather than cancel the edition, today's content balances recent developments with practical professional learning.</p>
+<h2><strong>🫒 The Olive Press</strong></h2>
+<p><em>Stay curious. Think creatively. Grow thoughtfully.</em></p>
+<p>STAY INFORMED · STAY SKILLED · THINK STRATEGICALLY</p>
+<p>Have a wonderful Friday and a lovely weekend!</p>
+<p><strong>Successfully sent to Gmail</strong></p>
+<p>maggiezrs@gmail.com</p>
+<p>Subject: The Olive Press | November 27, 2026</p>
+<p>HTML email and plain-text fallback sent successfully. Duplicate check completed.</p>
+<p>The email contains the substantive newsletter content and source links in a mobile-friendly layout. Interactive calculators and visual diagrams are exclusive to the ChatGPT edition.</p></main></body>
 </html>
