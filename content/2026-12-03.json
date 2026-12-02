@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-03",
+  "label": "Creative controls and better tests",
+  "joke": "My campaign asked for more creative freedom. I gave it a brand guidelines PDF and a very supportive nod.",
+  "brief": [
+    {
+      "title": "Check tomorrow’s Performance Max default.",
+      "summary": "Google says new campaigns will have landing-page image extraction on by default starting December 4. Existing campaign settings stay as they are."
+    },
+    {
+      "title": "TikTok and Singapore’s IMDA deepen their media partnership.",
+      "summary": "The agreement focuses on helping local media companies develop and distribute digital content and explore monetization."
+    },
+    {
+      "title": "Give customers a clear way to verify your ads.",
+      "summary": "Google’s December guidance points shoppers to advertiser identity in My Ad Center. A consistent brand name and destination make that check easier."
+    }
+  ],
+  "sections": [
+    {
+      "category": "AI & Paid Media",
+      "title": "Review which images Performance Max can pull",
+      "what": "Google announced that image extraction will default to on for newly created Performance Max campaigns from December 4 across its ad interfaces. The campaign-level default applies even where Dynamic Image Extensions are off at account level. Existing campaigns retain their settings.",
+      "why": "Landing-page photography may include partners, people, seasonal offers or editorial images whose permissions differ from your approved ad library. A Canadian brand can audit the same creative controls before launch. Campaign image eligibility alone does not indicate where a given asset will serve.",
+      "action": "Open one upcoming campaign brief. List images you can approve for advertising and check the landing page for assets with limited usage rights. Record your intended campaign-level setting before the campaign goes live.",
+      "visual": [
+        "New campaign → confirm image extraction setting",
+        "Landing page → review creative rights",
+        "Asset performance → compare against orders or qualified leads"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Developer Blog — Performance Max image extraction",
+          "url": "https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in",
+          "date": "2026-10-21"
+        }
+      ]
+    },
+    {
+      "category": "Platform Watch",
+      "title": "Look at vertical video as a distribution plan",
+      "what": "TikTok and Singapore’s Infocomm Media Development Authority signed a memorandum on December 2 covering local content development, distribution, monetization and experimentation with platform capabilities.",
+      "why": "The announcement describes a Singapore partnership. The reusable planning idea is to choose what each short clip should do as part of a larger story, then give viewers a good next step.",
+      "action": "Pick one existing video with a strong standalone moment. Edit a short version that answers one question and link people to the part of the full story that gives them more detail. Compare qualified visits and completion.",
+      "visual": [
+        "Standalone clip → related long-form content → measurable next step"
+      ],
+      "sources": [
+        {
+          "title": "TikTok and IMDA — Singapore media partnership",
+          "url": "https://newsroom.tiktok.com/tiktok-and-imda-strengthen-partnership-to-support-singapores-digital-content-ecosystem?lang=en-SG",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "category": "Marketing Trends",
+      "title": "Make advertiser identity easy to verify",
+      "what": "Google’s December 1 consumer guidance says shoppers can open My Ad Center from the menu on an ad in Search, YouTube or Discover to check the advertiser’s identity.",
+      "why": "Customers may pause when an ad, advertiser name and destination appear to belong to different businesses. Consistency helps them verify an offer quickly, especially during seasonal campaigns.",
+      "action": "Have someone outside your team open one live ad and check the advertiser name, landing-page domain and offer terms. Make a note of any mismatch and who can correct it.",
+      "visual": [
+        "Advertiser name · destination domain · offer terms"
+      ],
+      "sources": [
+        {
+          "title": "Google — December guidance on scam ads",
+          "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar · Established guidance",
+      "title": "Design a destination for the next question",
+      "what": "OpenAI announced a test of Sponsored Agents that lets a person begin a conversation with a business-sponsored agent after clicking an eligible ad.",
+      "why": "A conversational destination needs useful answers about fit, price and constraints. The announcement describes a test, so verify availability in your account and market before planning spend or projecting reach.",
+      "action": "Write three buyer questions your landing page or sales team can answer today. Choose one question that could help a prospect self-qualify and measure qualified inquiries if you test a conversational destination.",
+      "visual": [
+        "Ad click → buyer question → qualified inquiry"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI — Reimagining advertising with AI",
+          "url": "https://openai.com/index/reimagining-advertising-with-ai/",
+          "date": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "category": "Inspiration Lab · The Idea to Steal",
+      "title": "Measure who brand creative adds to the audience",
+      "what": "TikTok’s November 26 Memebox listing describes comparing audience reach across catalog ads and GMV Max as part of a branding effort. Its results are platform-reported case evidence.",
+      "why": "A reach comparison helps show whether a creative strategy contacts a different audience. A holdout or other credible experiment is needed to estimate how many sales the strategy caused.",
+      "action": "Draw two circles for your brand and performance audiences. Identify an overlap metric you can measure and define the business outcome for a later holdout. When volume supports testing, compare total orders or contribution margin.",
+      "visual": [
+        "Brand audience",
+        "Performance audience",
+        "Shared reach"
+      ],
+      "sources": [
+        {
+          "title": "TikTok for Business — November 26 Memebox case study listing",
+          "url": "https://ads.tiktok.com/business/en/inspiration",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Choose the experiment that fits your question",
+      "what": "Google’s Experiment Center distinguishes experiments that compare tactics and lift studies that estimate additional outcomes due to advertising.",
+      "why": "A bidding comparison and a decision about whether the spend drove incremental sales need different evidence.",
+      "action": "Open Experiment Center, choose a supported experiment type, keep one clear hypothesis and write down the decision metric. If you are comparing bids, measure qualified acquisition cost after conversion lag. Use a suitable lift design when the question is incremental sales.",
+      "visual": [
+        "Hypothesis → design → qualified acquisition cost"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help — Experiment Center",
+          "url": "https://support.google.com/google-ads/answer/16856494",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Change one variable in your next creative test",
+      "what": "Meta’s A/B tool splits audiences across variants. Its guidance calls for isolating the change you want to test.",
+      "why": "If the visual, offer and audience all change at once, the results give you little guidance on which change to repeat.",
+      "action": "Use A/B Testing in Ads Manager or Experiments. Keep the offer, destination and audience setup consistent while changing the opening shot. Pick cost per qualified inquiry or contribution per order and allow time for the outcome to mature.",
+      "visual": [
+        "Control opening shot ↔ new opening shot"
+      ],
+      "sources": [
+        {
+          "title": "Meta for Business — A/B testing guide",
+          "url": "https://secure.facebook.com/business/measurement/ab-testing",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Verify your conversion before optimizing toward it",
+      "what": "Campaign Manager supports conversion sources including LinkedIn Insight Tag, Conversions API and CSV uploads. Its conversion list shows whether activity is being received.",
+      "why": "An unverified event can make demand look weak or encourage optimization toward a proxy such as a click.",
+      "action": "In Campaign Manager, open Measure, then Conversion tracking. Create the conversion for an approved source, associate the relevant ad sets, and check the status after a genuine test action. Reconcile with CRM-qualified leads before adjusting spend.",
+      "visual": [
+        "Source → rule → ad set → status → CRM outcome"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Marketing Solutions Help — Create a conversion",
+          "url": "https://www.linkedin.com/help/lms/answer/a9655198",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Do a 15-minute creative rights check",
+      "what": "Google’s image-extraction notice recommends confirming advertising rights for landing-page imagery.",
+      "why": "Keeping the decision beside the creative brief makes it easier for the next person to apply the same controls.",
+      "action": "Pick one landing page. List the first five images, mark each as approved or requiring review, and record the campaign’s intended image extraction setting.",
+      "visual": [
+        "Five images · one ownership check · one setting"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Developer Blog — Performance Max image extraction",
+          "url": "https://developers.google.com/ads/blog/posts/2026/10/upcoming-changes-to-image-extraction-in",
+          "date": "2026-10-21"
+        }
+      ]
+    }
+  ],
+  "research": "Prepared on December 2 for the December 3 edition. Eight distinct linked sources. Dated announcements and the TikTok case study use publication dates. Dates on the three evergreen ad practice guides indicate when the documentation was checked. No platform-reported result is presented as a benchmark."
+}
