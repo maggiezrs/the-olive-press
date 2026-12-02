@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-02",
+  "label": "December planning · Archive recovery",
+  "joke": "What did the marketer put on the December wish list? One conversion event everybody could define.",
+  "brief": [
+    {
+      "title": "Favorites changes the audience-retention playbook.",
+      "summary": "Google is combining Preferred Sources and Discover follows under a single preference."
+    },
+    {
+      "title": "Check the conversion event before testing a new ad channel.",
+      "summary": "OpenAI’s October announcement expands measurement options for ChatGPT Ads."
+    },
+    {
+      "title": "Canadian retail media gets a practical test case.",
+      "summary": "Google’s November platform release describes Loblaw Advance audiences and SKU-level sales measurement."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Beyond the Headlines",
+      "title": "Give returning readers a reason to favorite you",
+      "what": "Google announced Favorites, bringing Preferred Sources and Discover follows into one setting that carries across Top Stories, Discover and AI features in Search. It also announced the global expansion of Search profiles for eligible publishers and creators.",
+      "why": "A consistent publishing promise gives people a reason to return. Treat preference-setting as an audience habit and check where Google makes it available to your publication.",
+      "action": "Try one sentence on an archive or welcome page that tells readers what they get each week. If your publisher profile is eligible, check the name, logo and recent posts.",
+      "visual": [
+        "Search preferences → repeat discovery",
+        "Eligible publisher profile → latest work"
+      ],
+      "sources": [
+        {
+          "title": "Google’s Search discovery announcement",
+          "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar · Established guidance",
+      "title": "Define the outcome you want measured",
+      "what": "OpenAI’s October product update expanded its measurement and brand suitability efforts for ChatGPT Ads.",
+      "why": "Teams evaluating a new ad surface need an agreed conversion definition and an understanding of what their measurement setup supports.",
+      "action": "Write a one-line definition of a qualified conversion and confirm who can reconcile the ad platform count with the source of record.",
+      "visual": [
+        "Ad exposure → measured action → business outcome"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI’s ads format and measurement announcement",
+          "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/",
+          "date": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "category": "Platform Watch · Canadian retail media",
+      "title": "Ask what SKU-level measurement covers",
+      "what": "Google’s November Display & Video 360 update describes access to Loblaw Advance audiences and closed-loop SKU-level sales measurement through Commerce Media Suite.",
+      "why": "Closed-loop reporting can connect campaign activity to measured sales for the participating retailer. A lift test answers the separate question of how many sales the campaign added.",
+      "action": "Before planning a test, ask which products, sales channels and lookback periods are included. Write down how you would estimate incremental sales.",
+      "visual": [
+        "Audience reach → measured SKU sales → incrementality test"
+      ],
+      "sources": [
+        {
+          "title": "November Google Marketing Platform release",
+          "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-november/",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "category": "Inspiration Lab · The Idea to Steal",
+      "title": "Test vertical reach with a common audience goal",
+      "what": "Google cited a Ford Motors case using its Vertical Video Unification tools, reporting a 26% lift in unique reach and a 19% reduction in cost per unique user.",
+      "why": "The platform-reported case suggests a testable question for your own brand. Costs will depend on markets, audiences and placements.",
+      "action": "Create one sound-off vertical edit from a proven concept. Compare unique reach and cost per unique user at a pre-agreed spend.",
+      "visual": [
+        "Ford case: +26% unique reach",
+        "Ford case: −19% cost per unique user"
+      ],
+      "sources": [
+        {
+          "title": "November Google Marketing Platform release",
+          "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-november/",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Map a paid conversion to its business record",
+      "what": "OpenAI’s ad update describes expanded measurement capabilities, giving teams a reason to review the outcome they feed into reporting.",
+      "why": "The platform event is easier to trust when it has a clear owner and can be traced to a real registration, purchase or qualified lead.",
+      "action": "Spend 15 minutes following one test event to a record in your CRM or order system. Record the expected delay and who owns any discrepancy.",
+      "visual": [
+        "Test event → CRM or order record → reporting check"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI’s ads format and measurement announcement",
+          "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/",
+          "date": "2026-10-05"
+        }
+      ]
+    }
+  ],
+  "research": "Archive recovery. The Search announcement is from December 1. The Ads Radar and retail-media notes revisit earlier announcements. Platform-reported Ford outcomes are presented as case study results."
+}

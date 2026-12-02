@@ -4,31 +4,67 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      send_date:
+        description: Edition date for link-only delivery (YYYY-MM-DD)
+        type: string
+        default: ''
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: olive-press-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   publish:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     steps:
-      - name: Check out edition
-        uses: actions/checkout@v4
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-      - name: Package static site
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@v4
+      - run: python3 scripts/publish.py _site
+      - name: Generate printable fallback
+        run: |
+          mkdir -p _fallback
+          for file in content/*.json; do
+            day=$(basename "$file" .json)
+            google-chrome --headless --no-pdf-header-footer --print-to-pdf="$PWD/_fallback/$day.pdf" "file://$PWD/_site/editions/$day.html"
+            test -s "_fallback/$day.pdf"
+          done
+      - uses: actions/upload-artifact@v4
         with:
-          path: .
+          name: olive-press-pdf-fallback
+          path: _fallback/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify public pages
+        run: python3 scripts/publish.py _site --verify https://maggiezrs.github.io/the-olive-press
+
+  deliver:
+    needs: publish
+    if: ${{ github.ref == 'refs/heads/main' && (inputs.send_date != '' || (github.event_name == 'push' && vars.OLIVE_AUTO_SEND == 'true')) }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/publish.py _site
+      - name: Send verified edition link
+        env:
+          SEND_DATE: ${{ inputs.send_date }}
+          OLIVE_GMAIL_FROM: ${{ secrets.OLIVE_GMAIL_FROM }}
+          OLIVE_GMAIL_APP_PASSWORD: ${{ secrets.OLIVE_GMAIL_APP_PASSWORD }}
+          OLIVE_RECIPIENT: ${{ secrets.OLIVE_RECIPIENT }}
+        run: python3 scripts/deliver.py _site "$SEND_DATE"

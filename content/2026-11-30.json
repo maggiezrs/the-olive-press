@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-30",
+  "label": "Cyber Monday · Archive recovery",
+  "joke": "Why did the marketer refresh the checkout page? It was the only meeting with a clear conversion goal.",
+  "brief": [
+    {
+      "title": "Shoppers checked the fine print.",
+      "summary": "Google’s Black Friday search data shows interest in deals alongside questions about online returns."
+    },
+    {
+      "title": "A busy forecast calls for a clean baseline.",
+      "summary": "Adobe’s September projection put U.S. online Cyber Monday spend at $15.1 billion."
+    },
+    {
+      "title": "Plan the end of the promo.",
+      "summary": "Google’s Demand Gen update added seasonality adjustments for short promotions with eligible bidding strategies."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Marketing Trends",
+      "title": "Make the return policy part of the offer",
+      "what": "Google reported that Black Friday search interest for deals reached a five-year high, alongside a sharp rise in searches about online-order returns.",
+      "why": "A customer can like the price and still abandon a page if the deadline, delivery date or return window is unclear. Google measured search interest, so use your own funnel data to gauge the impact.",
+      "action": "Open your top offer on a phone. Time how long it takes to find the delivery estimate and return window. Bring the harder-to-find answer closer to the purchase button.",
+      "visual": [
+        "Offer details",
+        "Delivery date",
+        "Return window"
+      ],
+      "sources": [
+        {
+          "title": "Google’s Black Friday search trends",
+          "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "category": "Measurement",
+      "title": "Keep Cyber Monday’s forecast out of your results column",
+      "what": "Adobe’s September model projected $15.1 billion in U.S. online Cyber Monday spending, up 6.2% year over year.",
+      "why": "A market forecast can help with staffing and pacing. Your own sales read needs comparable dates, attribution windows and offer terms.",
+      "action": "Save the forecast in the planning notes. In reporting, set a separate row for your actual net orders, completed purchases and returns.",
+      "visual": [
+        "Scope: U.S. online sales",
+        "Status: September forecast"
+      ],
+      "sources": [
+        {
+          "title": "Adobe’s September holiday forecast",
+          "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+          "date": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "category": "Platform Watch",
+      "title": "Give a temporary bidding adjustment an end date",
+      "what": "Google’s November Demand Gen release added seasonality adjustments with target CPA or target ROAS bidding for short promotions.",
+      "why": "A short-lived change in conversion rate has a different planning horizon from a permanent change in demand.",
+      "action": "Write down the promotion’s end time, your expected conversion-rate change and who owns the follow-up. Check campaign eligibility before applying an adjustment.",
+      "visual": [
+        "Start time → promotion → end time"
+      ],
+      "sources": [
+        {
+          "title": "Google’s November Demand Gen release",
+          "url": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "category": "Inspiration Lab · The Idea to Steal",
+      "title": "Build a video-to-product shelf",
+      "what": "Google highlighted Petco’s use of Demand Gen product feeds as an example of pairing YouTube creative with directly browsable catalogue items.",
+      "why": "A shopper who sees a relevant product can start comparing products without reconstructing what they saw in the ad.",
+      "action": "Adapt the format to one category using a short demonstration and a small product set. Compare qualified product-page visits and orders with your usual creative.",
+      "visual": [
+        "Demonstration → product shortlist → product page"
+      ],
+      "sources": [
+        {
+          "title": "Google’s November Demand Gen release",
+          "url": "https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Save a 15-minute promotion snapshot",
+      "what": "Adobe published a market-level forecast and Google published search-interest data, giving marketers two distinct kinds of context for the event.",
+      "why": "A pre-written note helps you interpret your own numbers once attribution and returns settle.",
+      "action": "Record the offer, local cutoff, tracking window and one comparison date in your reporting sheet.",
+      "visual": [
+        "Offer · cutoff · tracking window · baseline"
+      ],
+      "sources": [
+        {
+          "title": "Adobe’s September holiday forecast",
+          "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+          "date": "2026-09-28"
+        },
+        {
+          "title": "Google’s Black Friday search trends",
+          "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+          "date": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "research": "Archive recovery. Google’s search figures describe activity on its services. Adobe’s September figure is a forecast. The Demand Gen examples revisit established guidance for the final day of the sale."
+}

@@ -1,0 +1,148 @@
+"""Build dated issues and check the deployed bytes against the build manifest."""
+import argparse
+from datetime import date
+from hashlib import sha256
+from html import escape
+import json
+from pathlib import Path
+from string import Template
+from time import sleep
+from urllib.parse import urlsplit
+from urllib.request import Request, urlopen
+
+ROOT = Path(__file__).resolve().parents[1]
+LEGACY = "2026-11-27"
+DAYS = "Monday Tuesday Wednesday Thursday Friday Saturday Sunday".split()
+MONTHS = "January February March April May June July August September October November December".split()
+
+
+def iso(value):
+    if not isinstance(value, str) or date.fromisoformat(value).isoformat() != value:
+        raise ValueError("Expected a YYYY-MM-DD date")
+    return value
+
+
+def label(value):
+    day = date.fromisoformat(value)
+    return f"{DAYS[day.weekday()]}, {MONTHS[day.month - 1]} {day.day}, {day.year}"
+
+
+def validate(value, shape, path="edition"):
+    if shape is str:
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError(f"{path}: expected nonempty text")
+    elif isinstance(shape, list):
+        if not isinstance(value, list) or not value:
+            raise ValueError(f"{path}: expected a nonempty list")
+        for index, item in enumerate(value):
+            validate(item, shape[0], f"{path}[{index}]")
+    elif not isinstance(value, dict) or set(value) != set(shape):
+        raise ValueError(f"{path}: expected fields {', '.join(shape)}")
+    else:
+        for key, rule in shape.items():
+            validate(value[key], rule, f"{path}.{key}")
+
+
+SOURCE = {"title": str, "url": str, "date": str}
+SECTION = {
+    "category": str, "title": str, "what": str, "why": str,
+    "action": str, "visual": [str], "sources": [SOURCE],
+}
+SCHEMA = {
+    "date": str, "label": str, "joke": str,
+    "brief": [{"title": str, "summary": str}],
+    "sections": [SECTION], "research": str,
+}
+
+
+def load(file):
+    issue = json.loads(file.read_text(encoding="utf-8"))
+    validate(issue, SCHEMA)
+    if iso(issue["date"]) != file.stem or file.stem <= LEGACY:
+        raise ValueError(f"{file.name}: invalid issue date")
+    for section in issue["sections"]:
+        for source in section["sources"]:
+            url = urlsplit(source["url"])
+            if (url.scheme != "https" or not url.hostname or url.username or url.password
+                    or iso(source["date"]) > issue["date"]):
+                raise ValueError(f"{file.name}: invalid or future source")
+    return issue
+
+
+def render(issue, dates, homepage=False):
+    cards = []
+    for number, item in enumerate(issue["brief"], 1):
+        cards.append(f'<div class="brief-item"><span class="brief-number">{number:02}</span>'
+                     f'<div><strong>{escape(item["title"])}</strong><p>{escape(item["summary"])}</p></div></div>')
+    sections = []
+    for section in issue["sections"]:
+        sources = " · ".join(
+            f'<a href="{escape(s["url"])}">{escape(s["title"])}</a> ({s["date"]})'
+            for s in section["sources"]
+        )
+        visual = "".join(f"<li>{escape(item)}</li>" for item in section["visual"])
+        sections.append(f'<section class="issue-section"><p class="section-kicker">{escape(section["category"])}</p>'
+                        f'<h2>{escape(section["title"])}</h2><p><strong>What happened.</strong> {escape(section["what"])}</p>'
+                        f'<p><strong>Why it matters.</strong> {escape(section["why"])}</p>'
+                        f'<div class="visual-card"><ul>{visual}</ul></div>'
+                        f'<p><strong>Try this.</strong> {escape(section["action"])}</p><p>{sources}</p></section>')
+    archive = "".join(
+        f'<li><a href="{"editions/" if homepage else ""}{day}.html">{label(day)}</a></li>' for day in dates
+    )
+    return Template((ROOT / "templates/edition.html").read_text(encoding="utf-8")).substitute(
+        date=issue["date"], display_date=label(issue["date"]), label=escape(issue["label"]),
+        joke=escape(issue["joke"]), brief="\n".join(cards), sections="\n".join(sections),
+        research=escape(issue["research"]), archive=archive, home="index.html" if homepage else "../index.html",
+    )
+
+
+def build(output):
+    editions = sorted((ROOT / "content").glob("*.json"), reverse=True)
+    if not editions:
+        raise ValueError("No master content files found")
+    issues = [load(file) for file in editions]
+    dates = [issue["date"] for issue in issues] + [LEGACY]
+    pages = {"index.html": render(issues[0], dates, True).encode()}
+    for issue in issues:
+        # Older dated HTML stays byte-stable as future editions are added.
+        pages[f'editions/{issue["date"]}.html'] = render(
+            issue, [day for day in dates if day <= issue["date"]]
+        ).encode()
+    pages[f"editions/{LEGACY}.html"] = (ROOT / "editions" / f"{LEGACY}.html").read_bytes()
+    for name, body in pages.items():
+        path = output / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(body)
+    (output / "manifest.json").write_text(
+        json.dumps({name: sha256(body).hexdigest() for name, body in pages.items()}, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
+
+
+def verify(base, output, attempts=8):
+    manifest = json.loads((output / "manifest.json").read_text(encoding="utf-8"))
+    for attempt in range(attempts):
+        try:
+            for path, expected in manifest.items():
+                request = Request(f"{base.rstrip('/')}/{path}?build={expected[:16]}")
+                with urlopen(request, timeout=15) as response:
+                    if response.geturl().split("?")[0] != request.full_url.split("?")[0]:
+                        raise ValueError(f"Unexpected redirect for {path}")
+                    if response.status != 200 or sha256(response.read()).hexdigest() != expected:
+                        raise ValueError(f"Unexpected content at {path}")
+            return
+        except (OSError, ValueError) as failure:
+            if attempt + 1 == attempts:
+                raise RuntimeError(f"Public edition verification failed: {failure}") from failure
+            sleep(10)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--verify")
+    args = parser.parse_args()
+    if args.verify:
+        verify(args.verify, args.output)
+    else:
+        build(args.output)

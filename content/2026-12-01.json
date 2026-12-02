@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-01",
+  "label": "Cyber Week recap · Archive recovery",
+  "joke": "My dashboard wore a party hat this morning. Apparently it had counted last night’s sales twice.",
+  "brief": [
+    {
+      "title": "Cyber Monday finished ahead of forecast.",
+      "summary": "Adobe reported $15.6 billion in U.S. online spend, up 9.5% year over year."
+    },
+    {
+      "title": "Shopify saw agent-assisted discovery grow.",
+      "summary": "The platform reported 5.8 times the AI-driven traffic to merchant storefronts compared with 2025."
+    },
+    {
+      "title": "Search Console is adding AI click data.",
+      "summary": "Google announced reporting for AI Overviews and AI Mode clicks and click-through rates."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Marketing Trends",
+      "title": "Read Adobe’s record in its own market",
+      "what": "Adobe reported $15.6 billion in U.S. online Cyber Monday sales, up 9.5% year over year and above its $15.1 billion projection.",
+      "why": "A strong market benchmark is useful context. Your business still needs to account for discount depth, changes in order mix and the cost of fulfillment.",
+      "action": "Put net revenue and contribution margin next to gross revenue in your recap. Document how late returns will be treated.",
+      "visual": [
+        "Forecast: $15.1B",
+        "Reported: $15.6B",
+        "Scope: U.S. online Cyber Monday"
+      ],
+      "sources": [
+        {
+          "title": "Adobe Analytics Cyber Week recap",
+          "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Adobe’s September holiday forecast",
+          "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+          "date": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "category": "Marketing Trends",
+      "title": "Give agent referrals their own row",
+      "what": "Shopify reported that AI-driven traffic to merchant storefronts grew 5.8 times and orders from AI channels grew 6.6 times year over year over its Black Friday Cyber Monday period.",
+      "why": "Growth multiples depend on the starting base and the platform’s channel classification. Your own mix and order volume determine how much attention the channel warrants.",
+      "action": "Add an AI referral row to your scorecard with sessions, orders, revenue and a note about how you identify the traffic.",
+      "visual": [
+        "Shopify-reported: 5.8× traffic",
+        "Shopify-reported: 6.6× orders"
+      ],
+      "sources": [
+        {
+          "title": "Shopify’s Black Friday Cyber Monday report",
+          "url": "https://www.shopify.com/news/bfcm-data-2026",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "category": "Platform Watch",
+      "title": "Start a Search Console baseline for AI search",
+      "what": "Google announced global AI feature click and click-through-rate reporting, alongside impressions. It said AI query groups would arrive over the coming weeks.",
+      "why": "Separate visibility and click data can help teams decide which pages merit a closer look. The shape of the report will evolve as the rollout reaches more properties.",
+      "action": "Check one property and export the metrics currently available for a priority topic. Record the first date you observed the report.",
+      "visual": [
+        "Impressions → clicks → click-through rate"
+      ],
+      "sources": [
+        {
+          "title": "Google’s Search discovery announcement",
+          "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "category": "Inspiration Lab · The Idea to Steal",
+      "title": "Write product facts for a shopper’s question",
+      "what": "Shopify described agents searching merchant catalogues for context-specific requests, including gift searches tied to a hobby.",
+      "why": "A catalogue with clear compatibility, use cases and constraints gives people more facts to evaluate during comparison.",
+      "action": "Pick one product and add a short, accurate compatibility or use-case answer to the product information. Test that the facts agree across your feed and page.",
+      "visual": [
+        "Question → relevant facts → comparison"
+      ],
+      "sources": [
+        {
+          "title": "Shopify’s Black Friday Cyber Monday report",
+          "url": "https://www.shopify.com/news/bfcm-data-2026",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Reconcile one number before sending the recap",
+      "what": "Adobe’s report covers U.S. online shopping while Shopify’s results describe transactions and traffic across its merchants.",
+      "why": "Market and platform metrics answer different questions. Documenting geography and scope keeps a comparison interpretable.",
+      "action": "In 15 minutes, label every number in one slide with its source, geography and reporting window.",
+      "visual": [
+        "Source · geography · reporting window"
+      ],
+      "sources": [
+        {
+          "title": "Adobe Analytics Cyber Week recap",
+          "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Shopify’s Black Friday Cyber Monday report",
+          "url": "https://www.shopify.com/news/bfcm-data-2026",
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "research": "Archive recovery using reports published on December 1. The Adobe and Shopify figures describe different populations and are presented separately."
+}
