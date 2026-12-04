@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-07",
+  "label": "What did the campaign actually add?",
+  "joke": "My attribution report wanted a trophy. The control group asked to see the results first.",
+  "brief": [
+    {
+      "title": "Use YouTube trends to build a creative hypothesis",
+      "summary": "Google’s new YouTube Insights helps teams discover emerging topics and includes a beta view into paid and organic overlap."
+    },
+    {
+      "title": "Read the footnotes behind a new-customer claim",
+      "summary": "OpenAI’s Omnilux study distinguishes directional holdout results from the share of attributed buyers who were new."
+    },
+    {
+      "title": "Give automated creative a review rule",
+      "summary": "TikTok’s Q4 preview describes ways to approve recommended assets before they run or keep your selection fixed."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Marketing Trends",
+      "title": "Turn a rising YouTube topic into a testable creative brief",
+      "what": "Google introduced YouTube Insights on December 3. Its announcement describes AI-assisted trend discovery and insight into creator conversations. Paid and organic reach overlap is a beta capability.",
+      "why": "A topic with momentum can inform a useful opening line or customer question. It still takes a controlled test to learn whether that message helps your brand.",
+      "action": "Pick one topic relevant to a known customer problem. Test a creative opening drawn from that conversation against your current opening while keeping the offer and destination consistent. Compare qualified responses.",
+      "visual": [
+        "Topic → customer question → creative hypothesis"
+      ],
+      "sources": [
+        {
+          "title": "Google — YouTube Insights launch",
+          "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar · Inspiration Lab",
+      "title": "Read a holdout result alongside attribution",
+      "what": "OpenAI published a case study describing a geographic holdout for Omnilux, run with measurement partner Haus. It reported directional signs of lift and separately reported the brand’s direct-click new-customer share.",
+      "why": "The attributed share describes who received conversion credit. The geographic experiment asks how many orders the campaign may have added. OpenAI describes the lift estimates as directional, and the result is specific to this advertiser.",
+      "action": "Before testing a conversational ad channel, define a new customer and choose a primary business measure. If your sample supports it, match comparable geographies and reserve a holdout. If sample size is small, record the remaining uncertainty when you decide whether to extend the test.",
+      "visual": [
+        "Attribution: who received credit",
+        "Holdout: estimated additional orders"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI — Omnilux customer case study",
+          "url": "https://openai.com/ads/customers/omnilux/",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "category": "AI & Paid Media",
+      "title": "Set review rules for recommended creative",
+      "what": "TikTok’s October product preview describes Smart+ Creative Selection, including options to add recommended creatives automatically, review them first, or keep a fixed group of assets.",
+      "why": "A fixed set makes it easier to interpret a comparison. Recommendations with review can help when a team needs more creative variety and can check rights, accuracy and offer details.",
+      "action": "Check feature availability for your market and account. Pick one review rule for the campaign, then write down who can approve creator rights and offer claims. Use net sales or qualified leads to assess the test.",
+      "visual": [
+        "Eligibility → review rule → approved assets → business result"
+      ],
+      "sources": [
+        {
+          "title": "TikTok for Business — Q4 2026 Product Preview",
+          "url": "https://ads.tiktok.com/business/en-US/blog/tiktok-product-preview-4q26",
+          "date": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "category": "Platform Watch · Microsoft Advertising",
+      "title": "Audit the copied campaign before splitting traffic",
+      "what": "Microsoft’s experiment documentation describes a copy of a search campaign that receives a portion of its budget and traffic. It lists items that may be excluded from the copy.",
+      "why": "If audiences or assets differ unexpectedly, a test planned around one change can end up comparing several. Check the setup before drawing conclusions.",
+      "action": "Open the Experiments tab, review the items that were not copied, and document your intended change. Define a result that would justify switching, such as a lower cost per qualified lead with comparable volume.",
+      "visual": [
+        "Base campaign ↔ experiment",
+        "Check the copied settings before launch"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft Learn — Campaign experiments (checked December 4)",
+          "url": "https://learn.microsoft.com/en-us/advertising/campaign-management-service/experiment?view=bingads-13",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Match the experiment type to the decision",
+      "what": "Google’s Experiment Center distinguishes tests of campaign settings and creative from lift studies that estimate additional outcomes.",
+      "why": "A setting comparison answers a narrower question than whether the advertising itself created extra sales.",
+      "action": "In Experiment Center, choose a supported test for the decision you’re making. Write the primary outcome and the minimum useful improvement before launch. Let conversion lag settle before deciding whether to keep the change.",
+      "visual": [
+        "Decision → experiment type → business metric"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help — Experiment Center (checked December 4)",
+          "url": "https://support.google.com/google-ads/answer/16856494",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Use A/B Testing for a creative choice",
+      "what": "Meta’s A/B guide describes assigning people to separate groups to compare one campaign variable. It distinguishes A/B Testing from Conversion Lift.",
+      "why": "Two overlapping ad sets can make a comparison hard to interpret. Use randomized splits when you have a focused hypothesis and enough volume.",
+      "action": "In Ads Manager or Experiments, compare two versions with one changed opening shot and the same offer and destination. Use qualified inquiry cost or contribution per order in the decision, and treat a small sample as inconclusive.",
+      "visual": [
+        "Same offer · one creative change · split audience"
+      ],
+      "sources": [
+        {
+          "title": "Meta for Business — Ad testing and lift guidance (checked December 4)",
+          "url": "https://secure.facebook.com/business/measurement/ab-testing",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Plan for the possibility of no winner",
+      "what": "LinkedIn’s testing guidance describes comparing two campaigns that differ by one variable and notes that a test can end without a clear winner.",
+      "why": "A small difference in click rate can be less useful than evidence about whether the campaign attracted the right accounts or led to qualified conversations.",
+      "action": "Use Campaign Manager testing for one format or creative comparison. Set a minimum useful difference in cost per qualified lead or meeting booked. If the test is inconclusive, keep your baseline and decide whether greater volume would justify another test.",
+      "visual": [
+        "Primary outcome · minimum useful difference · decision rule"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn — Testing in Campaign Manager (checked December 4)",
+          "url": "https://business.linkedin.com/advertise/ads/testing",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Write a 15-minute decision rule",
+      "what": "Google and LinkedIn both provide tools for comparing campaign changes. The platforms’ reporting helps evaluate a hypothesis when the design fits the question.",
+      "why": "A written decision rule keeps a promising intermediate metric from overshadowing the outcome you originally cared about.",
+      "action": "Complete this sentence for one campaign this week: We’ll adopt the change if it improves [business outcome] by [minimum useful amount] after [conversion lag], with [volume or quality safeguard].",
+      "visual": [
+        "Outcome · threshold · lag · safeguard"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help — Experiment Center (checked December 4)",
+          "url": "https://support.google.com/google-ads/answer/16856494",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "LinkedIn — Testing in Campaign Manager (checked December 4)",
+          "url": "https://business.linkedin.com/advertise/ads/testing",
+          "date": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "research": "Prepared early on December 4 for Monday, December 7. Seven distinct official sources support the edition. Documentation without a publication date uses its review date, indicated in the source title. The TikTok and Microsoft items revisit established guidance. The Omnilux findings come from a published advertiser case study and are separated from general recommendations."
+}
