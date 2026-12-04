@@ -30,7 +30,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/publish.py _site
+      - name: Validate edition sources and dates
+        run: python3 scripts/publish.py --check
+      - name: Render validated editions
+        run: python3 scripts/publish.py _site
       - name: Generate printable fallback
         run: |
           mkdir -p _fallback
@@ -114,7 +117,7 @@ jobs:
         run: |
           day="${SEND_DATE:-$(TZ=America/Vancouver date +%F)}"
           case "$day" in
-            2026-11-30|2026-12-01|2026-12-02)
+            2026-11-30|2026-12-01|2026-12-02|2026-12-03|2026-12-04)
               echo "Edition $day was already delivered through Gmail."
               exit 0
               ;;
