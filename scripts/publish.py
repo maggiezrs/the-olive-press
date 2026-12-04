@@ -27,29 +27,55 @@ def label(value):
     return f"{DAYS[day.weekday()]}, {MONTHS[day.month - 1]} {day.day}, {day.year}"
 
 
-def validate(value, shape, path="edition"):
-    if shape is str:
-        if not isinstance(value, str) or not value.strip():
-            raise ValueError(f"{path}: expected nonempty text")
+def problems(value, shape, path, issue_date):
+    if isinstance(shape, dict):
+        if not isinstance(value, dict):
+            yield f"{path}: expected an object"
+            return
+        for key in sorted(set(shape) - set(value)):
+            yield f"{path}.{key}: missing required field"
+        for key in sorted(set(value) - set(shape)):
+            yield f"{path}.{key}: unexpected field"
+        for key, rule in shape.items():
+            if key in value:
+                yield from problems(value[key], rule, f"{path}.{key}", issue_date)
     elif isinstance(shape, list):
         if not isinstance(value, list) or not value:
-            raise ValueError(f"{path}: expected a nonempty list")
-        for index, item in enumerate(value):
-            validate(item, shape[0], f"{path}[{index}]")
-    elif not isinstance(value, dict) or set(value) != set(shape):
-        raise ValueError(f"{path}: expected fields {', '.join(shape)}")
-    else:
-        for key, rule in shape.items():
-            validate(value[key], rule, f"{path}.{key}")
+            yield f"{path}: expected a nonempty list"
+            return
+        for index, item in enumerate(value, start=1):
+            yield from problems(item, shape[0], f"{path}[{index}]", issue_date)
+    elif not isinstance(value, str) or not value.strip():
+        yield f"{path}: expected nonempty text"
+    elif shape == "date":
+        if not valid_date(value):
+            yield f"{path}: expected a valid YYYY-MM-DD date"
+        elif path != "edition.date" and issue_date and value > issue_date:
+            yield f"{path}: source date is after the edition date"
+    elif shape == "url":
+        try:
+            url = urlsplit(value)
+            valid = url.scheme == "https" and url.hostname and not (url.username or url.password)
+        except ValueError:
+            valid = False
+        if not valid:
+            yield f"{path}: expected an HTTPS source URL"
 
 
-SOURCE = {"title": str, "url": str, "date": str}
+def valid_date(value):
+    try:
+        return iso(value)
+    except ValueError:
+        return None
+
+
+SOURCE = {"title": str, "url": "url", "date": "date"}
 SECTION = {
     "category": str, "title": str, "what": str, "why": str,
     "action": str, "visual": [str], "sources": [SOURCE],
 }
 SCHEMA = {
-    "date": str, "label": str, "joke": str,
+    "date": "date", "label": str, "joke": str,
     "brief": [{"title": str, "summary": str}],
     "sections": [SECTION], "research": str,
 }
@@ -57,16 +83,29 @@ SCHEMA = {
 
 def load(file):
     issue = json.loads(file.read_text(encoding="utf-8"))
-    validate(issue, SCHEMA)
-    if iso(issue["date"]) != file.stem or file.stem <= LEGACY:
-        raise ValueError(f"{file.name}: invalid issue date")
-    for section in issue["sections"]:
-        for source in section["sources"]:
-            url = urlsplit(source["url"])
-            if (url.scheme != "https" or not url.hostname or url.username or url.password
-                    or iso(source["date"]) > issue["date"]):
-                raise ValueError(f"{file.name}: invalid or future source")
+    day = valid_date(issue.get("date")) if isinstance(issue, dict) else None
+    errors = list(problems(issue, SCHEMA, "edition", day))
+    if day and (day != file.stem or day <= LEGACY):
+        errors.append(f"edition.date: must match the filename and be later than {LEGACY}")
+    if errors:
+        raise ValueError("\n".join(errors))
     return issue
+
+
+def load_issues():
+    files = sorted((ROOT / "content").glob("*.json"), reverse=True)
+    if not files:
+        raise ValueError("No master content files found")
+    issues = []
+    errors = []
+    for file in files:
+        try:
+            issues.append(load(file))
+        except (OSError, ValueError) as error:
+            errors.extend(f"{file.name}: {line}" for line in str(error).splitlines())
+    if errors:
+        raise ValueError("\n".join(errors))
+    return issues
 
 
 def render(issue, dates, homepage=False):
@@ -97,10 +136,7 @@ def render(issue, dates, homepage=False):
 
 
 def build(output):
-    editions = sorted((ROOT / "content").glob("*.json"), reverse=True)
-    if not editions:
-        raise ValueError("No master content files found")
-    issues = [load(file) for file in editions]
+    issues = load_issues()
     dates = [issue["date"] for issue in issues] + [LEGACY]
     pages = {"index.html": render(issues[0], dates, True).encode()}
     for issue in issues:
@@ -139,10 +175,19 @@ def verify(base, output, attempts=8):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("output", type=Path)
-    parser.add_argument("--verify")
+    parser.add_argument("output", type=Path, nargs="?")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--verify")
+    mode.add_argument("--check", action="store_true", help="Validate all edition masters without rendering")
     args = parser.parse_args()
-    if args.verify:
-        verify(args.verify, args.output)
-    else:
-        build(args.output)
+    try:
+        if args.check:
+            print(f"Validated {len(load_issues())} edition master file(s).")
+        elif args.output is None:
+            parser.error("output is required unless --check is used")
+        elif args.verify:
+            verify(args.verify, args.output)
+        else:
+            build(args.output)
+    except ValueError as error:
+        parser.exit(1, f"{error}\n")
