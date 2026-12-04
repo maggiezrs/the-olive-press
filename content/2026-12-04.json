@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-04",
+  "label": "Beyond the click: measure the customer",
+  "joke": "My dashboard asked for a year-end review. I told it impressions were good, but we needed to talk about commitment.",
+  "brief": [
+    {
+      "title": "ChatGPT Ads: new customer stories",
+      "summary": "OpenAI listed Omnilux and Mandarin Oriental case studies on December 3 and 2. Treat early evidence as a starting point for testing."
+    },
+    {
+      "title": "Creator content meets limited-time offers",
+      "summary": "TikTok’s December 2 Roadhouse case illustrates how creator distribution can generate attention; sales impact still needs measurement."
+    },
+    {
+      "title": "Make lead quality the goal",
+      "summary": "Google, Meta and LinkedIn offer ways to connect lead generation with downstream outcomes."
+    }
+  ],
+  "sections": [
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "New customer stories put acquisition in focus",
+      "what": "OpenAI’s customer story index added Omnilux on December 3 and Mandarin Oriental on December 2. The titles describe early new-customer lift and travel-planning discoverability respectively; detailed results were not reviewed.",
+      "why": "Discovery and acquisition are different goals. A new visitor is not necessarily a new paying customer.",
+      "action": "Define a new customer using your order history before testing a conversational ad channel. Compare acquisition cost and contribution margin, not just clicks.",
+      "visual": [
+        "Discovery → first visit → first purchase"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI — Customer stories",
+          "url": "https://openai.com/ads/customers/",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "category": "Inspiration Lab · The Idea to Steal",
+      "title": "Give creators a timely reason to tell your story",
+      "what": "TikTok’s December 2 Roadhouse restaurant case listing reports 343,000+ landing page clicks, 8,000+ new followers and 74.8 million impressions for a limited-edition menu campaign using TikTok One.",
+      "why": "These platform-reported attention metrics do not establish incremental restaurant sales. The transferable idea is a specific, time-limited product story with creator-led distribution.",
+      "action": "Give three creators the same product benefit and let each explain it in their own voice. Track unique landing URLs and actual redemptions or orders; use a holdout where feasible.",
+      "visual": [
+        "74.8M impressions",
+        "343K+ landing page clicks",
+        "8K+ followers",
+        "Sales lift not established"
+      ],
+      "sources": [
+        {
+          "title": "TikTok — Case study listing",
+          "url": "https://ads.tiktok.com/business/en/inspiration",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "category": "AI & Paid Media",
+      "title": "Conversational search changes the creative brief",
+      "what": "Google announced AI Mode ad expansion to Canada and nine other markets on October 28. Its US multiturn ad launch was announced separately.",
+      "why": "Longer, more contextual searches make clear product facts and relevant landing pages valuable. Canadian availability does not guarantee an individual campaign placement, nor establish Canadian multiturn availability.",
+      "action": "Audit one product page for use cases, limitations and pricing. Check eligible campaign settings and reporting in your account; compare qualified sales rather than attributing blended campaign lift to AI Mode.",
+      "visual": [
+        "Context → eligible ad → auction → business outcome"
+      ],
+      "sources": [
+        {
+          "title": "Google — AI Mode expansion",
+          "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
+          "date": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "category": "Marketing Trends",
+      "title": "The cheapest lead can be the most expensive customer",
+      "what": "Established editorial guidance: form completion and purchase are different events. For example, $1,000 spent on 100 leads with five customers yields $200 acquisition cost; $1,000 on 50 leads with ten customers yields $100.",
+      "why": "Optimizing solely for lead volume can reward the wrong audience. These figures are hypothetical, not campaign results.",
+      "action": "Add qualified-lead rate, customer acquisition cost and gross margin to your weekly scorecard.",
+      "visual": [
+        "A: $10 CPL → $200 CAC",
+        "B: $20 CPL → $100 CAC"
+      ],
+      "sources": [
+        {
+          "title": "Meta — Lead ads with forms",
+          "url": "https://secure.facebook.com/business/ads/ad-objectives/lead-generation/lead-ads-with-forms",
+          "date": "Undated guidance; reviewed 2026-12-04"
+        }
+      ]
+    },
+    {
+      "category": "Platform Watch",
+      "title": "Use a cross-platform quality check",
+      "what": "No new Microsoft Advertising announcement was verified for this edition. Established editorial guidance: compare search intent, conversion lag and qualified outcomes separately across Google, Microsoft, Meta, TikTok and LinkedIn.",
+      "why": "Imported settings and similar platform metrics do not guarantee equivalent audiences or business results.",
+      "action": "Select one campaign per platform and reconcile its reported conversions with CRM or order data. Record differences before changing budget.",
+      "visual": [
+        "Platform conversions → CRM reconciliation → budget decision"
+      ],
+      "sources": []
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Improve offline conversion signals",
+      "what": "Enhanced conversions for leads uses first-party data to supplement offline conversion imports. Google documentation describes a unified enhanced conversions setting from April 2026 and Data Manager API migration from June 15.",
+      "why": "Better matching can support measurement and bidding, but does not prove incremental sales.",
+      "action": "Use Google Ads conversion settings to enable enhanced conversions where appropriate, configure the tag or Data Manager connection, and test qualified lead uploads. Use consented data only. Avoid switching bidding goals until data is reliable; compare qualified acquisition cost after conversion lag.",
+      "visual": [
+        "Lead → CRM qualification → conversion import"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads — Enhanced conversions for leads",
+          "url": "https://support.google.com/google-ads/answer/11347292?hl=en",
+          "date": "Undated guidance; reviewed 2026-12-04"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Optimize for conversion leads, not just form fills",
+      "what": "Meta documents a conversion leads performance goal for instant forms and recommends CRM feedback through Conversions API.",
+      "why": "A low-friction form can generate volume without producing valuable prospects.",
+      "action": "In Ads Manager choose Leads, Instant form and Maximize number of conversion leads if available. Connect lead retrieval and CRM feedback, validate events, then compare with a volume-optimized control. Avoid sparse or unreliable qualification signals.",
+      "visual": [
+        "Instant form → CRM → qualified outcome → feedback"
+      ],
+      "sources": [
+        {
+          "title": "Meta — Lead ads with forms",
+          "url": "https://secure.facebook.com/business/ads/ad-objectives/lead-generation/lead-ads-with-forms",
+          "date": "Undated guidance; reviewed 2026-12-04"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Build a form that qualifies without overwhelming",
+      "what": "LinkedIn Lead Gen Forms support standard fields, custom questions, privacy information and a post-submit destination.",
+      "why": "A useful qualification question can help sales prioritize leads, but extra friction may reduce volume.",
+      "action": "In Campaign Manager open Assets, Lead generation forms, Create form. Add essential fields, one useful qualification question, privacy policy and confirmation destination. Attach to a lead-generation ad and test the CRM integration. Compare cost per qualified opportunity, not just CPL.",
+      "visual": [
+        "Form → qualification → opportunity"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn — Create Lead Gen Forms",
+          "url": "https://www.linkedin.com/help/learning/answer/a427102/?lang=en-US",
+          "date": "Undated guidance; reviewed 2026-12-04"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Run a 15-minute lead-quality audit",
+      "what": "Practical editorial exercise: choose one campaign with at least some mature CRM outcomes.",
+      "why": "The exercise identifies whether your optimization goal matches your business goal.",
+      "action": "Record spend, leads, qualified leads and customers. Divide spend by each count, note conversion lag, and choose one signal to improve next week.",
+      "visual": [
+        "Spend ÷ leads",
+        "Spend ÷ qualified leads",
+        "Spend ÷ customers"
+      ],
+      "sources": []
+    }
+  ],
+  "research": "Seven distinct linked source pages were reviewed as search excerpts on December 4, including current OpenAI and TikTok listings and established official platform guidance. Full case studies and independent corroboration were not reviewed. The 50-source aspiration was not met; no new Microsoft announcement was verified. Hypothetical examples are labeled."
+}
