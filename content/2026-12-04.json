@@ -98,7 +98,13 @@
       "visual": [
         "Platform conversions → CRM reconciliation → budget decision"
       ],
-      "sources": []
+      "sources": [
+        {
+          "title": "Microsoft Learn — Offline conversion imports (documentation checked December 4)",
+          "url": "https://learn.microsoft.com/en-us/advertising/campaign-management-service/applyofflineconversions?view=bingads-13",
+          "date": "2026-12-04"
+        }
+      ]
     },
     {
       "category": "Best Ad Practice · Google Ads",
@@ -162,8 +168,14 @@
         "Spend ÷ qualified leads",
         "Spend ÷ customers"
       ],
-      "sources": []
+      "sources": [
+        {
+          "title": "Google Ads Help — Qualified and converted leads (documentation checked December 4)",
+          "url": "https://support.google.com/google-ads/answer/11459091",
+          "date": "2026-12-04"
+        }
+      ]
     }
   ],
-  "research": "Seven distinct linked source pages were reviewed as search excerpts on December 4, including current OpenAI and TikTok listings and established official platform guidance. Full case studies and independent corroboration were not reviewed. The 50-source aspiration was not met; no new Microsoft announcement was verified. Hypothetical examples are labeled."
+  "research": "Seven distinct linked source pages were reviewed as search excerpts on December 4, including current OpenAI and TikTok listings and established official platform guidance. Full case studies and independent corroboration were not reviewed. The 50-source aspiration was not met; no new Microsoft announcement was verified. Hypothetical examples are labeled. Two official documentation links were also checked directly on December 4 to support the Platform Watch and lead-quality audit sections."
 }
