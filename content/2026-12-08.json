@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-08",
+  "label": "Give holiday creative a job to do",
+  "joke": "The campaign brief asked for a hook. The creative team wanted to know what it was supposed to catch.",
+  "brief": [
+    {
+      "title": "A creator format is worth studying",
+      "summary": "TikTok’s year-end roundup shows how a creator’s jingles grew into a brand collaboration."
+    },
+    {
+      "title": "Write for a comparison question",
+      "summary": "OpenAI’s holiday playbook highlights product comparison as a shopping use case for ChatGPT."
+    },
+    {
+      "title": "Connect attention to a business result",
+      "summary": "Choose the audience, cost and downstream outcome before judging a holiday test."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Marketing Trends · The Idea to Steal",
+      "title": "Learn from a format the creator already owns",
+      "what": "TikTok’s December 4 year-end roundup highlighted creator Romeo’s Dr Pepper jingle and said it led to a national commercial and other brand partnerships.",
+      "why": "A creator’s recognizable format can make a product fit naturally into a story. TikTok’s account describes reach and subsequent partnerships. Sales impact would need separate evidence.",
+      "action": "Ask one creator to pitch a product story using a format their audience already knows. Agree on usage rights and define a downstream measure such as first-time orders or qualified visits.",
+      "visual": [
+        "Recognizable format → useful story → measurable next step"
+      ],
+      "sources": [
+        {
+          "title": "TikTok Newsroom — The Year on TikTok",
+          "url": "https://newsroom.tiktok.com/the-year-on-tiktok-2026-the-moments-we-already-miss?lang=en",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "Make comparison easier for holiday shoppers",
+      "what": "OpenAI’s holiday playbook describes shoppers using ChatGPT to compare options and features examples of brands using product-feed ads.",
+      "why": "People comparing products need clear distinctions such as compatibility, delivery date or return terms. Advertiser examples from the platform give teams ideas for testing, and availability should be checked before planning spend.",
+      "action": "Pick three similar products and rewrite one field so a shopper can tell them apart. Check that the product feed and landing page agree. If you run a test, compare first-time orders and returns.",
+      "visual": [
+        "Comparison question → accurate product fact → order quality"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI Ads — 2026 holiday playbook (checked December 8)",
+          "url": "https://openai.com/ads/holiday/",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "AI & Paid Media",
+      "title": "Treat trend discovery and media evaluation as separate jobs",
+      "what": "Google’s YouTube Insights announcement describes AI-assisted trend discovery and a beta view of paid and organic reach overlap.",
+      "why": "Trend data can help a team choose a creative angle. Reach overlap tells you who may have seen both types of content. A separate test can help estimate the additional business outcome.",
+      "action": "Choose one emerging question in your category. Test it as an opening line while keeping the offer fixed. Record which metric you will use to make a decision before checking results.",
+      "visual": [
+        "Audience question → opening line → business metric"
+      ],
+      "sources": [
+        {
+          "title": "Google — YouTube Insights launch",
+          "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "category": "Platform Watch · Microsoft Advertising",
+      "title": "Account for delay in offline conversion reporting",
+      "what": "Microsoft documents imports for outcomes that happen after an ad click, such as an offline sale. Its API guide says the data can take up to six hours to appear after submission.",
+      "why": "Reporting lag can make a recent campaign look worse than a mature campaign. Comparing both using the same observation window gives a cleaner view.",
+      "action": "Pick one imported goal. Write down the time of the event, its upload and when it appeared in reporting. Give new and old campaigns the same time to collect outcomes.",
+      "visual": [
+        "Event time → upload time → reporting time"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft Learn — Offline conversion imports (checked December 8)",
+          "url": "https://learn.microsoft.com/en-us/advertising/campaign-management-service/applyofflineconversions?view=bingads-13",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Define qualification before changing the optimization goal",
+      "what": "Google Ads distinguishes leads qualified in an external system from converted leads that reach a selected milestone.",
+      "why": "Campaigns can optimize toward a more useful signal when your team agrees on what qualifies and enough events reach the platform.",
+      "action": "Define one qualification stage in your CRM. Check that the imported conversion reflects that stage, then compare cost per qualified lead and lead volume before and after a controlled change.",
+      "visual": [
+        "Form submission → qualified lead → customer"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help — Qualified and converted leads (checked December 8)",
+          "url": "https://support.google.com/google-ads/answer/11459091",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Use Conversion Lift for the budget question",
+      "what": "Meta describes Conversion Lift as a way to estimate outcomes caused by advertising. Ads Manager reports the outcomes it attributes to campaigns.",
+      "why": "An attribution report helps track campaign activity. A randomized lift study can answer whether more sales occurred because of the spend.",
+      "action": "If your account and volume support it, choose a lift study and define a primary purchase event before launch. Use your own order data and margins to decide whether the incremental results justify the spend.",
+      "visual": [
+        "Attributed sales · incremental sales · margin"
+      ],
+      "sources": [
+        {
+          "title": "Meta for Business — Ad measurement and Conversion Lift (checked December 8)",
+          "url": "https://secure.facebook.com/business/measurement?locale=en_GB",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Check who is in your audience before broadening it",
+      "what": "LinkedIn says Campaign Manager can provide insights about Matched and Saved Audiences, subject to members’ preferences.",
+      "why": "Seeing common job titles or skills can surface a new message or segment to test. The audience description alone gives no indication of whether the leads will qualify.",
+      "action": "Review the audience in Campaign Manager and choose one attribute to test. Change just that attribute in the comparison and use cost per qualified meeting as the outcome if volume permits.",
+      "visual": [
+        "Audience insight → one targeting change → qualified meetings"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Campaign Manager — Audience insights (checked December 8)",
+          "url": "https://www.linkedin.com/help/lms/answer/a1343058",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Run a 15-minute offer consistency check",
+      "what": "OpenAI’s holiday playbook emphasizes consideration and comparison, where shoppers need accurate product information.",
+      "why": "When a feed and landing page disagree on an offer, it becomes harder to tell whether the message or the buying experience caused the drop-off.",
+      "action": "Open one ad or feed entry, then its product page. Check price, availability, delivery and returns side by side. Assign an owner to the first discrepancy you find.",
+      "visual": [
+        "Price · availability · delivery · returns"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI Ads — 2026 holiday playbook (checked December 8)",
+          "url": "https://openai.com/ads/holiday/",
+          "date": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "research": "Seven distinct official sources support this December 8 edition. Review dates for evergreen documentation are labeled in the source titles. The creator example and platform guidance are used as ideas to test."
+}
