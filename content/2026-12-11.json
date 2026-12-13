@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-11",
+  "label": "Separate what you can count from what you can claim",
+  "joke": "The dashboard brought three conversion totals to the meeting. They were all correct about different things.",
+  "brief": [
+    {
+      "title": "Compare like with like",
+      "summary": "The documented ChatGPT Ads GA4 beta uses property-level aggregates. That is not a campaign attribution total."
+    },
+    {
+      "title": "Audit one model output",
+      "summary": "Check an AI review of creative against known facts before using it to make budget or approval decisions."
+    },
+    {
+      "title": "Find and fix one measurement gap",
+      "summary": "Map duplicate events and missing first-time orders before ranking performance."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Marketing Trends",
+      "title": "Use holiday benchmarks as questions, not targets",
+      "what": "Adobe’s December 1 U.S. Cyber Week recap reported $48.6 billion in online spending, up 9.9% year over year. That is a U.S. market observation, not a forecast for an individual advertiser.",
+      "why": "A stronger market can make your raw sales look better even if traffic quality or margin deteriorated.",
+      "action": "Compare your own year-over-year net orders, margin and acquisition mix for equivalent shopping days before writing a budget recommendation.",
+      "visual": [
+        "Market context → your comparable dates → net orders"
+      ],
+      "sources": [
+        {
+          "title": "Adobe Analytics · U.S. Cyber Week 2026 recap",
+          "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "category": "AI & Paid Media",
+      "title": "Have AI check a creative set, then verify the exceptions",
+      "what": "OpenAI’s December 11 release notes introduce GPT-6.3 Astra, including support for demanding analysis. This is a model update, not a change to how ads are served.",
+      "why": "An assistant can flag missing proof, mismatched offers or inconsistent terminology. It cannot approve claims or supply facts from a source you never gave it.",
+      "action": "Give an approved tool three ads and current offer terms. Ask it to list discrepancies with a supporting quote for each, then verify the flags yourself. Do not upload client data without permission.",
+      "visual": [
+        "Approved assets → flagged mismatch → human review"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI · Model release notes for December 11",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "Keep GA4 totals separate from ad credit",
+      "what": "OpenAI documents a GA4 connection beta that imports aggregate reports from the chosen property. The first import covers the previous 30 completed days in the property’s time zone and spans traffic sources.",
+      "why": "A property total and a platform-attributed total answer different questions. Matching their date range alone won't make the totals agree.",
+      "action": "On paper, put the GA4 all-source and platform-attributed views in separate columns. Align the event name, time zone and dates. Request early access or connect only if your organization authorizes it.",
+      "visual": [
+        "Property totals ≠ platform-attributed outcomes"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI Help Center · GA4 connection beta (undated reference)",
+          "url": "https://help.openai.com/en/articles/20001562-connecting-google-analytics-4-to-ads-manager",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "Search Watch",
+      "title": "Read AI search visibility and clicks together",
+      "what": "Google’s December 1 Search Central notes describe new reporting and guidance, including clicks and CTR in generative-AI reports and AI query groups in Insights.",
+      "why": "An impression says you were shown. A click or a useful visit helps tell you whether people found a reason to take the next step.",
+      "action": "Where reports are available, choose one query group. Review impression and click changes for the same period, then inspect the page against a real buyer question.",
+      "visual": [
+        "Impressions → clicks → next action"
+      ],
+      "sources": [
+        {
+          "title": "Google Search Central · December 1 documentation update",
+          "url": "https://developers.google.com/search/updates",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "category": "The Idea to Steal",
+      "title": "Storyboard before asking for polished assets",
+      "what": "Google’s December 11 roundup of AI image uses includes storyboards and character reference sheets. These are examples, not evidence of ad performance.",
+      "why": "A few frames can expose a missing product demonstration before you spend time making a polished video.",
+      "action": "Sketch three frames: the buyer’s problem, the product in use, and the proof or next action. Replace any generated product detail with an approved real image before production.",
+      "visual": [
+        "Problem → product in use → proof"
+      ],
+      "sources": [
+        {
+          "title": "Google · 2026 Nano Banana creative examples",
+          "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Pick a conversion window that matches the purchase cycle",
+      "what": "Google Ads conversion windows determine how long after an ad interaction an outcome can be recorded in Google Ads.",
+      "why": "A short window can miss slower conversions. A long window does not make every attributed result incremental.",
+      "action": "Review how long closed orders typically take, then compare campaigns using the same maturity window. Before editing settings, document what historic reporting and bidding comparisons might change.",
+      "visual": [
+        "Interaction → typical delay → comparable cohorts"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help · Conversion windows (undated reference)",
+          "url": "https://support.google.com/google-ads/answer/3123169",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Check for duplicate purchase events",
+      "what": "When Pixel and Conversions API report the same action, Meta documents using matching event names and event IDs to help deduplicate it.",
+      "why": "A duplicated purchase can mask a real decline or make a campaign look artificially efficient.",
+      "action": "Have the tracking owner place one test order in a safe environment and verify that browser and server use the same ID for that order, while different orders use distinct IDs.",
+      "visual": [
+        "One order → browser and server → one purchase"
+      ],
+      "sources": [
+        {
+          "title": "Meta for Business · Conversions API (undated reference)",
+          "url": "https://secure.facebook.com/business/tools/conversions-api",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Test one downstream event before expanding imports",
+      "what": "LinkedIn’s Conversions API is a way to share conversion data from the tools advertisers use to track business outcomes.",
+      "why": "An imported milestone only helps if your team agrees what it means and if reporting does not count the same outcome twice.",
+      "action": "Pick one approved event, such as a meeting Sales accepted. Check a small set against CRM counts and avoid treating the same online and offline action as separate milestones.",
+      "visual": [
+        "CRM definition → approved event → checked counts"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Marketing Solutions Help · Conversions API (undated reference)",
+          "url": "https://www.linkedin.com/help/lms/answer/a1655394",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Spend 15 minutes naming every conversion total",
+      "what": "The GA4 connection example illustrates how two charts can measure different scopes.",
+      "why": "A label such as ‘conversions’ can hide whether the count is an all-source event, an attributed result or a verified order.",
+      "action": "Write what each of three dashboard totals includes, which dates it covers and who owns it. Rename the first ambiguous label without changing the underlying data.",
+      "visual": [
+        "Metric name → scope → owner"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI Help Center · GA4 connection beta (undated reference)",
+          "url": "https://help.openai.com/en/articles/20001562-connecting-google-analytics-4-to-ads-manager",
+          "date": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "research": "Retrospective edition for 2026-12-11, supported by 8 distinct primary sources. Dated items use publication or update dates. “Undated reference” dates are edition cutoffs, not claimed release dates. Platform reports are labeled and tests are suggestions, not measured results."
+}

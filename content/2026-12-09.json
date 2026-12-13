@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-09",
+  "label": "Give discovery a measurable next step",
+  "joke": "The ad said “shop now.” The inventory dashboard replied, “Bold of you.”",
+  "brief": [
+    {
+      "title": "Get ready without switching checkout",
+      "summary": "TikTok announced a Canadian Shop launch for the first half of 2027. Creator concepts can be tested now."
+    },
+    {
+      "title": "Check the explanation, not just the chart",
+      "summary": "Use an AI-generated analytics diagnosis as a question you can reproduce."
+    },
+    {
+      "title": "Write one answer buyers can use",
+      "summary": "Turn a recurring comparison or compatibility question into a clear page section."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Marketing Trends",
+      "title": "TikTok Shop is coming to Canada. Test demand now.",
+      "what": "TikTok announced that Shop is coming to Canada in the first half of 2027, including shoppable videos, live shopping and creator affiliates. The announcement did not give an exact launch date or seller fees.",
+      "why": "A creator demo can teach you what gets buyers interested before you make a platform or checkout decision.",
+      "action": "Pick one product you already ship in Canada. Test two opening hooks with the same offer. Compare first-time orders and contribution after creator costs, shipping and returns.",
+      "visual": [
+        "One product → two hooks → existing checkout → net first orders"
+      ],
+      "sources": [
+        {
+          "title": "TikTok Newsroom · Canadian Shop announcement",
+          "url": "https://newsroom.tiktok.com/tiktok-shop-expanding-to-canada-in-2027?lang=en-CA",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "AI & Paid Media",
+      "title": "Make Ask Advisor show its work",
+      "what": "Google’s December 8 Analytics post describes Ask Advisor, an English-language beta, as a way to ask follow-up questions about changes in performance.",
+      "why": "An explanation can speed up investigation. It still needs to match the underlying report and the way you define a conversion.",
+      "action": "Ask which device or channel drove a change in checkout completion. Rebuild the comparison with the same dates and segments, then write down one plausible alternative explanation.",
+      "visual": [
+        "Question → report → competing explanation"
+      ],
+      "sources": [
+        {
+          "title": "Google Analytics · Ask Advisor for year-end review",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "Give the picture one job",
+      "what": "In October, OpenAI described image-led ad formats that can show what a product looks like, how it is used or what it enables.",
+      "why": "One clear use case helps someone who is comparing options. An image cannot carry an unsupported claim about fit, price or availability.",
+      "action": "Sketch an ad with a photo that shows a real use case, such as a carry-on fitting a specific size limit. Check that the landing page supports the claim before testing.",
+      "visual": [
+        "Buyer question → useful image → matching page detail"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI · Ad formats and measurement",
+          "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/",
+          "date": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "category": "Search Watch",
+      "title": "Annotate the spam update before rewriting pages",
+      "what": "Google marked its December spam update complete on December 9 after releasing it on December 8. Its notice says it applied globally and across languages.",
+      "why": "A visibility change near a rollout warrants investigation, not a blanket assumption about what caused it.",
+      "action": "Mark the rollout window in your reporting. Compare affected landing pages with steady ones and check timing, indexing and page changes before changing copy.",
+      "visual": [
+        "Rollout date → pages affected → evidence to check"
+      ],
+      "sources": [
+        {
+          "title": "Google Search Status Dashboard · Spam rollout completed",
+          "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "The Idea to Steal",
+      "title": "Answer the question people ask after the first question",
+      "what": "Google’s 2026 search review describes longer follow-up questions and more searches that combine formats such as text and images. These are observations from Google, not evidence about one store’s audience.",
+      "why": "A useful product page can answer both the obvious question and the practical one that follows, such as whether an item fits or can arrive in time.",
+      "action": "Pick one recurring support question. Add a precise answer with a size, compatibility or delivery detail to the relevant page, then check whether it reduces repeated questions.",
+      "visual": [
+        "Support question → specific answer → fewer repeat questions"
+      ],
+      "sources": [
+        {
+          "title": "Google · How people searched in 2026",
+          "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Use real search terms to spot the mismatch",
+      "what": "The search terms report shows available queries that triggered ads. A keyword label alone does not tell you what a person meant.",
+      "why": "A search for a free template can look similar to a product search while calling for a very different offer.",
+      "action": "Review a mature week of terms alongside qualified outcomes. Write a tight negative for a clearly irrelevant theme, and preview what valuable queries a broader exclusion might block.",
+      "visual": [
+        "Query → intended action → tighten one theme"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help · Search terms report (undated reference)",
+          "url": "https://support.google.com/google-ads/answer/2472708",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Hold the offer still when testing a hook",
+      "what": "Meta documents A/B testing to compare ad variants.",
+      "why": "If a new hook also gets a new offer and a new audience, the winning report may not tell you which change mattered.",
+      "action": "Try two first lines for the same video and hold audience, offer and landing page steady. Pick booked calls or net orders as the decision measure when there is enough volume.",
+      "visual": [
+        "One offer · two hooks · one decision measure"
+      ],
+      "sources": [
+        {
+          "title": "Meta for Business · A/B testing (undated reference)",
+          "url": "https://secure.facebook.com/business/measurement/ab-testing",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Ask one question Sales can use",
+      "what": "LinkedIn Lead Gen Forms support required custom questions as well as profile fields.",
+      "why": "Each extra field can add friction. One question can be worth it if the answer changes how Sales follows up.",
+      "action": "Compare a short form with the same form plus one pick-list question, such as rollout timing. Judge accepted leads and bookings, not form completion alone.",
+      "visual": [
+        "Short form → useful answer → better follow-up"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Marketing Solutions Help · Lead Gen Form fields (undated reference)",
+          "url": "https://www.linkedin.com/help/lms/answer/a425337",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Spend 15 minutes mapping the first useful action",
+      "what": "Google’s Analytics example starts with where shoppers dropped off, then asks why.",
+      "why": "A shared definition keeps a team from treating every signup or click as progress.",
+      "action": "Choose one campaign. On paper, write its next two user actions and circle the one that would tell you someone got value. Check whether you can already count it.",
+      "visual": [
+        "Campaign → action one → first useful action"
+      ],
+      "sources": [
+        {
+          "title": "Google Analytics · Ask Advisor for year-end review",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "date": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "research": "Retrospective edition for 2026-12-09, supported by 8 distinct primary sources. Dated items use publication or update dates. “Undated reference” dates are edition cutoffs, not claimed release dates. Platform reports are labeled and tests are suggestions, not measured results."
+}

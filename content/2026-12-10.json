@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-10",
+  "label": "Make the path from video to buying easier",
+  "joke": "The video got a million views. The finance team asked whether any of them came with a receipt.",
+  "brief": [
+    {
+      "title": "Check where direct checkout actually works",
+      "summary": "Google’s YouTube checkout rollout is U.S.-specific. Merchant-platform expansion is a separate development."
+    },
+    {
+      "title": "Break out visual channels",
+      "summary": "Use Demand Gen’s channel report to decide what needs another test."
+    },
+    {
+      "title": "Borrow a repeatable series",
+      "summary": "Find a creator format you can repeat without changing the offer every time."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Marketing Trends",
+      "title": "Turn a trend forecast into a listening brief",
+      "what": "TikTok’s December 10 forecast looks ahead to 2027 through creator, conversation and community patterns. It includes platform-reported brand examples.",
+      "why": "A trend report is a place to find a question, not a reason to commit next quarter’s spend.",
+      "action": "Look through comments and support questions for one repeated problem. Brief two creators to explain it in their own words, and record how many useful next actions follow.",
+      "visual": [
+        "Repeated question → creator brief → response worth counting"
+      ],
+      "sources": [
+        {
+          "title": "TikTok Newsroom · TikTok Next 2027",
+          "url": "https://newsroom.tiktok.com/tiktok-next-2027-ca?lang=en-CA",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "AI & Paid Media",
+      "title": "Read the channel report before moving budget",
+      "what": "Google’s December Demand Gen Drop reviews 2026 work on channel reporting and prioritization, creative enhancements and data signals. This is a recap, not a claim that every feature launched December 10.",
+      "why": "A cheap result on one surface can reflect a different type of engagement. See whether the people it brings in buy or qualify.",
+      "action": "Pull a mature period by channel and annotate creative format and goal. Pick one surface where qualified results merit a test, and check availability before changing the account.",
+      "visual": [
+        "Channel cost → mature outcomes → one test"
+      ],
+      "sources": [
+        {
+          "title": "Google · December Demand Gen Drop",
+          "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "Commerce Watch",
+      "title": "Separate U.S. YouTube checkout from merchant onboarding",
+      "what": "Google announced that UCP-powered checkout was rolling out on YouTube Ads on phones and TVs in the U.S. It separately described a Shopify expansion to eligible merchants in the U.S., Canada and Australia.",
+      "why": "Those announcements describe different layers. A Canadian store should not infer that its YouTube audience can use the U.S. checkout flow.",
+      "action": "Verify merchant eligibility; review one SKU’s inventory, variants and returns terms. If you run an eligible test, compare completed net orders and support issues with your existing checkout.",
+      "visual": [
+        "Market eligibility → accurate feed → net orders"
+      ],
+      "sources": [
+        {
+          "title": "Google · Direct checkout expands on YouTube Ads",
+          "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "Write a context hint as a shopping situation",
+      "what": "OpenAI’s reference describes context hints as a way to clarify when ads may be relevant. It does not describe guaranteed keyword matches.",
+      "why": "A useful hint names a decision a person is trying to make, not a pile of product synonyms.",
+      "action": "Write one sentence per distinct buying situation. For example: someone comparing compact desks for a room with limited floor space. Match the ad and page to that constraint.",
+      "visual": [
+        "Situation → relevant promise → matching landing page"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI Help Center · Writing context hints (undated reference)",
+          "url": "https://help-lb.openai.com/en/articles/20001521-writing-context-hints-for-chatgpt-ads",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "The Idea to Steal",
+      "title": "Use a recurring recap instead of a one-off splash",
+      "what": "TikTok’s December 10 FIFA partnership announcement describes plans for recurring live recaps with creators and soccer voices during the 2027 tournament.",
+      "why": "You don’t need an event sponsorship to borrow the rhythm. A recurring format gives viewers a reason to return and gives your team comparable episodes.",
+      "action": "Choose one weekly buyer question and film a 30-second answer in a consistent format. Track qualified visits by episode rather than adding up all views.",
+      "visual": [
+        "Same format → new question → comparable results"
+      ],
+      "sources": [
+        {
+          "title": "TikTok Newsroom · FIFA Women’s World Cup partnership",
+          "url": "https://newsroom.tiktok.com/tiktok-and-fifa-team-up-for-fifa-womens-world-cup-brazil-2027-ca?lang=en-CA",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Give a vertical demo a channel-specific test",
+      "what": "Demand Gen channel controls can tailor delivery, including to YouTube Shorts. Google also recommends using broader inventory to maximize reach.",
+      "why": "A Shorts-only test may help answer a creative-fit question. It does not establish that the entire campaign should leave other channels.",
+      "action": "Start with a limited test if the footage was produced for that surface. Hold the goal and offer steady, and compare quality and cost with the broader setup.",
+      "visual": [
+        "Vertical asset → scoped test → quality and cost"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help · Demand Gen channel controls (undated reference)",
+          "url": "https://support.google.com/google-ads/answer/15973205?hl=en",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Check asset fit before excluding placements",
+      "what": "Meta’s Advantage+ placements can distribute ads across eligible surfaces automatically.",
+      "why": "Poor cropping is a fixable creative problem. It is different from weak business outcomes on a placement.",
+      "action": "Preview the same concept in vertical and feed formats. Replace the badly cropped version and compare qualified outcome cost before excluding a placement on click data alone.",
+      "visual": [
+        "Preview → fix crop → measure meaningful results"
+      ],
+      "sources": [
+        {
+          "title": "Meta for Business · Advantage+ placements (undated reference)",
+          "url": "https://secure.facebook.com/business/ads/meta-advantage-plus/placements",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Use professional demographics to check who saw the ad",
+      "what": "Campaign Manager provides professional demographics for ads where enough activity is available.",
+      "why": "A senior-sounding audience name is no substitute for checking the roles you actually reached or the companies Sales accepted.",
+      "action": "Review job function, seniority and company characteristics where reported. Check against accepted leads and pick one role or message change to test.",
+      "visual": [
+        "Who saw it → who qualified → next audience choice"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Help · Professional demographics for ads (undated reference)",
+          "url": "https://www.linkedin.com/help/linkedin/answer/a424171/demographics-for-your-ads?lang=en",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Do a 15-minute mobile-to-checkout walk",
+      "what": "Google’s checkout expansion aims to shorten the path from discovery to purchase.",
+      "why": "Your existing path may also have an avoidable step, whether or not you can turn on an in-platform checkout.",
+      "action": "Start with one mobile ad and walk through to the final order review without buying. Record the first point where shipping, delivery or returns become clear and fix one avoidable surprise.",
+      "visual": [
+        "Ad → product page → order review"
+      ],
+      "sources": [
+        {
+          "title": "Google · Direct checkout expands on YouTube Ads",
+          "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+          "date": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "research": "Retrospective edition for 2026-12-10, supported by 8 distinct primary sources. Dated items use publication or update dates. “Undated reference” dates are edition cutoffs, not claimed release dates. Platform reports are labeled and tests are suggestions, not measured results."
+}
