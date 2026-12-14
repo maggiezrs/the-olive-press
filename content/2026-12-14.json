@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-14",
+  "label": "Check the promise before you pay for the click",
+  "joke": "My holiday ad promised delivery by Friday. The warehouse asked which Friday. We've moved that question above the fold.",
+  "brief": [
+    {
+      "title": "Read the category before the headline",
+      "summary": "November’s U.S. retail total rose, but not every category moved in the same direction."
+    },
+    {
+      "title": "Let AI suggest, not approve",
+      "summary": "Give Muse or a sponsored agent a small set of inputs you can check against actual policy and business results."
+    },
+    {
+      "title": "Update last-mile promises first",
+      "summary": "Match your ad, landing page and checkout to a delivery promise your team can actually meet."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Marketing Trends",
+      "title": "The holiday headline is not your category’s story",
+      "what": "The December 10 CNBC/NRF Retail Monitor put U.S. November retail sales excluding auto dealers and gas stations up 3.4% year over year on a seasonally adjusted basis. Electronics and appliances rose 7.57%, but furniture and home furnishings fell 2.73%.",
+      "why": "A broad sales lift can hide soft demand where you sell. The Monitor also changed methodology starting with September data, which limits comparisons to earlier published figures.",
+      "action": "Compare net orders and contribution margin for your own category by equivalent shopping days. If units rose only because price and shipping subsidies got deeper, keep the revenue win separate from the profitability call.",
+      "visual": [
+        "November U.S. retail: +3.4% year over year",
+        "Electronics and appliances: +7.57%",
+        "Furniture and home furnishings: −2.73%"
+      ],
+      "sources": [
+        {
+          "title": "NRF · November Retail Monitor",
+          "url": "https://cdn.nrf.com/media-center/press-releases/cnbc-nrf-retail-monitor-shows-sales-grew-again-in-november-as-thanksgiving-weekend-saw-record-turnout",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "AI & Paid Media",
+      "title": "Give Meta’s Muse one question, not the budget",
+      "what": "On December 10 Meta described expanded Muse connectors, including HubSpot and Adobe, and help analyzing which Meta ads to improve. Meta also described testing access in eligible Meta One plans; availability can vary.",
+      "why": "You may save time spotting a weak ad, but a proposed fix based on cheap clicks can make revenue worse. Connector access also determines what the assistant can see.",
+      "action": "With an approved tool, start with an anonymized weekly export. Ask for one creative change supported by spend, acquisition cost and first-time orders, plus one reason not to make it. Validate against your own report before acting.",
+      "visual": [
+        "Sanitized export → one suggestion → human verification"
+      ],
+      "sources": [
+        {
+          "title": "Meta for Business · December Muse announcement",
+          "url": "https://cb-iq.facebook.com/business/news/more-ways-to-grow-your-small-business-with-muse",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "Test the hard customer questions before publishing a Business Agent",
+      "what": "OpenAI’s help center documents ready-made tests and a custom CSV in Ads Manager, plus a preview for follow-up questions. A published agent can be added to an eligible campaign; not every account has access.",
+      "why": "Reliable answers about a specific product’s shipping, returns and pricing are more useful than a smooth greeting. A wrong promise creates work for support and can erode trust.",
+      "action": "Use five fictional but realistic questions: delivery by postcode, an excluded return, a variant’s price, an out-of-stock item and a question the agent should not answer. Verify facts and links against signed-off pages; fix the instructions and rerun the same test before publishing.",
+      "visual": [
+        "Five questions → expected answer and URL → rerun after fixes"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI Help Center · Business Agent testing guide (checked Dec 14)",
+          "url": "https://help.openai.com/en/articles/20001735-testing-a-business-agent-in-ads-manager",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI Help Center · Sponsored Agents eligibility (checked Dec 14)",
+          "url": "https://help.openai.com/en/articles/20001524-sponsored-agents-in-chatgpt-ads",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "Search Watch",
+      "title": "Don’t add AI Search clicks to your GA4 sessions",
+      "what": "Google’s December 10 analytics update adds an organic Google generative AI report by page, country and device when Search Console is linked. Its clicks and impressions are shown separately from GA4 sessions and key events.",
+      "why": "You can identify pages getting surfaced without making a claim that a specific AI placement led to a sale. The report does not cover paid AI placements or other AI services.",
+      "action": "Sort by impressions, pick two relevant pages with low click-through rates, and check the landing copy for a reason to visit beyond the answer already shown. Review on-site outcomes separately as a page diagnostic, not an attribution join.",
+      "visual": [
+        "Organic AI Search clicks and impressions ≠ GA4 sessions or key events"
+      ],
+      "sources": [
+        {
+          "title": "Google Analytics · December 10 release note",
+          "url": "https://support.google.com/analytics/answer/9164320?hl=en",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Google Analytics Help · Generative AI report limits (checked Dec 14)",
+          "url": "https://support.google.com/analytics/answer/19061024?hl=en",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "The Idea to Steal",
+      "title": "Use a delivery date, not a countdown",
+      "what": "The U.S. Postal Service published recommended send-by dates by service for holiday deliveries. They are carrier recommendations, not a guarantee for any retailer or destination.",
+      "why": "The purchase question this week is often whether the order will arrive in time. Getting a fast click with a vague promise can cost you expedited shipping, refund volume or both.",
+      "action": "Build two messages from your real cutoff: ‘See delivery dates for your ZIP code’ before it, then ‘Pick up locally’ or ‘Send a digital gift’ where those options actually exist. Subtract your own processing time before promising any date.",
+      "visual": [
+        "Carrier recommendation → warehouse buffer → checkout promise"
+      ],
+      "sources": [
+        {
+          "title": "USPS · Holiday shipping and busiest-week advisory",
+          "url": "https://about.usps.com/newsroom/national-releases/2026/1208-usps-is-ready-for-the-busiest-week-of-2026.pdf",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Use Demand Gen channel reporting as the start of a test",
+      "what": "Google’s December Demand Gen roundup points to a channel performance report and channel prioritization for Demand Gen.",
+      "why": "A low reported CPA can reflect audience mix or different conversion paths rather than extra sales. Removing a channel based on that number alone can also remove useful discovery.",
+      "action": "Compare channel spend and results over equally mature dates using the same business event. If you test a prioritization change, hold offer and creative as steady as you can and review first-time order cost as well as reported CPA.",
+      "visual": [
+        "Channel report → same outcome and dates → controlled test"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads · December Demand Gen Drop",
+          "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Check the creator’s ad permission before briefing a whole shoot",
+      "what": "Meta’s Instagram collaboration guide distinguishes partnership ad permissions and creator codes from ordinary content publishing. Both partners must meet eligibility requirements.",
+      "why": "A post can perform organically yet still be unavailable for paid use. A rights or identity issue is cheaper to catch before you commit production budget.",
+      "action": "Check eligibility and paid-use permission on one approved asset and confirm the disclosure. Keep the offer and destination consistent when comparing it with a brand-handle ad; include creator and production costs in the decision.",
+      "visual": [
+        "One approved asset → permission and disclosure → all-in cost"
+      ],
+      "sources": [
+        {
+          "title": "Instagram for Business · Creator collaborations (checked Dec 14)",
+          "url": "https://secure.facebook.com/business/instagram/collaborate-with-creators",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Use the Ad test variable to learn which message works",
+      "what": "LinkedIn’s Ad-variable A/B test compares ad sets that differ in format or content. For a copy comparison, the guide has you keep a single ad format.",
+      "why": "Changing a document ad to video while rewriting the value proposition won’t tell you which change moved the outcome.",
+      "action": "Plan two versions of one format: a pain-led opener versus a proof-led opener, with the same offer, destination and audience. If qualified leads are too sparse for a confident call, report the result as inconclusive rather than picking a winner on clicks.",
+      "visual": [
+        "Same format and offer → one change to the opener → quality check"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Marketing Solutions Help · Ad-variable A/B testing (checked Dec 14)",
+          "url": "https://www.linkedin.com/help/lms/answer/a1502016",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Give your busiest ad a 15-minute promise audit",
+      "what": "Carrier recommendations and ad previews are useful only if they match the experience customers actually get.",
+      "why": "A stale deadline is easier to fix than a week of support tickets or refunded purchases.",
+      "action": "Spend five minutes opening the busiest ad and product page, five checking what checkout shows for a sample region, and five writing down the first mismatch and its owner. On paper, set the customer cutoff to the carrier date minus handling time and a realistic buffer.",
+      "visual": [
+        "5 min ad and page → 5 min checkout → 5 min assign one fix"
+      ],
+      "sources": [
+        {
+          "title": "USPS · Holiday shipping and busiest-week advisory",
+          "url": "https://about.usps.com/newsroom/national-releases/2026/1208-usps-is-ready-for-the-busiest-week-of-2026.pdf",
+          "date": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "research": "This December 14 edition cites 10 distinct primary sources. ‘Checked Dec 14’ identifies an undated or live reference, not a claimed announcement date. Retail figures are reported U.S. industry observations. Test designs and examples are editorial suggestions, not performance results."
+}
