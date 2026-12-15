@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-15",
+  "label": "Count new people, not just more impressions",
+  "joke": "The dashboard counted me on my phone and laptop. I’m flattered, but I’m still one customer.",
+  "brief": [
+    {
+      "title": "Buy new reach, not just more exposure",
+      "summary": "Ask where audiences overlap before renewing an awareness buy."
+    },
+    {
+      "title": "Preview claims before launching",
+      "summary": "Use sample ads to catch mistakes, then check what actually serves."
+    },
+    {
+      "title": "Watch the second order",
+      "summary": "A first purchase helped by a discount says less than a customer who comes back."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Marketing Trends",
+      "title": "Is your next buy finding new people?",
+      "what": "On December 14 Nielsen announced that Nielsen ONE Ads measures supported Microsoft Advertising inventory across screens, including Bing, MSN, Edge, Outlook and Microsoft Casual Games.",
+      "why": "Unduplicated reach helps show whether extra placements find new people or reach the same people again. It does not establish incremental sales.",
+      "action": "Ask for reach and frequency on the same audience, geography and dates, with and without the added inventory. Divide additional cost by additional unique reach and compare with your awareness objective.",
+      "visual": [
+        "Extra impressions ≠ extra people. Illustrative: $500 ÷ 2,000 additional people = $0.25 per person."
+      ],
+      "sources": [
+        {
+          "title": "Nielsen · Microsoft measurement announcement",
+          "url": "https://www.nielsen.com/news-center/2026/nielsen-brings-cross-platform-ad-intelligence-to-microsoft-properties/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "AI & Paid Media",
+      "title": "Make AI Brief pass a claims check",
+      "what": "Google’s AI Brief documentation describes campaign-level guidance for messaging or matching, with sample ads or queries where supported.",
+      "why": "A convincing preview is not proof of what will serve. A model can produce a plausible delivery promise the business cannot keep.",
+      "action": "Try one approved rule in an eligible campaign, such as ‘do not promise an arrival date.’ Check how the tool interpreted it against the landing page, then review served assets or search terms for exceptions.",
+      "visual": [
+        "Rule → preview → landing page → live quality check"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help · AI Brief (checked Dec 15)",
+          "url": "https://support.google.com/google-ads/answer/18961866?hl=en",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "Ask the plugin to report what it can actually see",
+      "what": "OpenAI’s Ads Manager plugin guide describes spend, clicks and configured attributed conversions. Conversion value is not passed to the plugin, so it cannot report revenue or return on ad spend.",
+      "why": "A campaign with more attributed conversions is not necessarily the better business bet. The outcomes may have different order values or contribution.",
+      "action": "Review one complete period for spend and measurement gaps. Separately compare confirmed orders, values and costs in your own reporting. Don’t ask the plugin to infer missing revenue.",
+      "visual": [
+        "Platform spend and events here; order value and margin there."
+      ],
+      "sources": [
+        {
+          "title": "OpenAI Help Center · Ads Manager plugin (checked Dec 15)",
+          "url": "https://help.openai.com/en/articles/20001558-using-the-ads-manager-plugin-in-chatgpt-and-codex",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "Search Watch",
+      "title": "Save a baseline before the next core update",
+      "what": "Google’s status dashboard preannounced a December core update. The incident history still shows no release entry at this check.",
+      "why": "A before-and-after comparison is stronger if you preserve the baseline now and wait for changes to settle. Holiday demand can move separately from rankings.",
+      "action": "Save your top pages and queries by search type and device. After Google confirms the rollout ended, wait a full week before comparing equivalent periods. Investigate sustained changes before rewriting good pages.",
+      "visual": [
+        "Baseline → confirmed end → one full week → compare"
+      ],
+      "sources": [
+        {
+          "title": "Google Search Status Dashboard · December preannouncement",
+          "url": "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Google Search Central · Core update guidance (checked Dec 15)",
+          "url": "https://developers.google.com/search/docs/ranking/core-updates?hl=en",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "The Idea to Steal",
+      "title": "Measure the first order after the deal",
+      "what": "DoorDash Canada’s holiday promotion includes featured merchant deal days, with a RONA offer scheduled for December 22.",
+      "why": "A discount can help someone try a new category. Whether they come back without the same subsidy is a separate question.",
+      "action": "Compare equally mature new-customer cohorts within a category. Track second-order rate and contribution after the first discount. Try a relevant reorder reminder versus normal messaging in a controlled test.",
+      "visual": [
+        "First offer → first order → unsubsidized repeat"
+      ],
+      "sources": [
+        {
+          "title": "DoorDash Canada · Holiday campaign",
+          "url": "https://about.doordash.com/en-ca/news/doordash-holiday-season-2026",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Make each headline stand on its own",
+      "what": "Responsive search ads can combine headline and description assets in different ways.",
+      "why": "Several headlines that sound good together in a draft can repeat the same phrase or leave a required qualifier out when served.",
+      "action": "Read headlines alone and in pairs. Keep each clear and distinct. If a required line must appear, review Google’s pinning guidance rather than assuming two assets always appear together.",
+      "visual": [
+        "Offer / reason to believe / next step"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help · Responsive search ad practices (checked Dec 15)",
+          "url": "https://support.google.com/google-ads/answer/6167122?hl=en",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Use a holdout when you need to know what the ads added",
+      "what": "Meta’s Conversion Lift compares outcomes for eligible test and control groups.",
+      "why": "A platform-attributed purchase is not always a purchase caused by the ad. A holdout estimates what happened beyond the baseline.",
+      "action": "Choose one business outcome before launch, such as first purchase, and check that the campaign has enough volume for the study. Treat an inconclusive result as inconclusive, not as zero lift.",
+      "visual": [
+        "Test conversion rate vs. control conversion rate → estimated lift"
+      ],
+      "sources": [
+        {
+          "title": "Meta · Conversion Lift (checked Dec 15)",
+          "url": "https://business.facebook.com/business/measurement/conversion-lift",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Pick one qualified-lead event source",
+      "what": "LinkedIn’s guidance points to using one source for the same qualified-lead event, such as CRM Sync or Conversions API, to avoid duplicate reporting.",
+      "why": "If the same lead qualifies twice in the reporting feed, you can optimize toward inflated counts.",
+      "action": "Match the event name to one CRM stage, verify that each lead qualifies once, and reconcile a recent complete cohort before switching campaign optimization.",
+      "visual": [
+        "One CRM stage → one source → one event"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn Marketing Solutions · Qualified leads (checked Dec 15)",
+          "url": "https://www.linkedin.com/help/lms/answer/a6553958",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Spend 15 minutes fixing three scorecard labels",
+      "what": "Exposure, attributed conversions and business results each answer a different question. Reporting dates and attribution windows shape how you read them.",
+      "why": "Calling all three ‘performance’ hides whether the team buys attention, takes platform credit or generates profitable sales.",
+      "action": "Put one measure from each group in a weekly scorecard. Add period, denominator and source beside each. Circle the business result you’ll use for the spending decision.",
+      "visual": [
+        "Reach → attributed event → retained customer or contribution"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI Help Center · Measuring campaign performance (checked Dec 15)",
+          "url": "https://help.openai.com/en/articles/20001214-measuring-campaign-performance-in-ads-manager",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "research": "This edition cites 10 distinct primary sources. Checked dates identify live or undated references, not publication dates. Platform capabilities are not measured outcomes; examples and tests are editorial suggestions."
+}
