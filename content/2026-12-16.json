@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-16",
+  "label": "A sales report is not a lift test",
+  "joke": "The dashboard says it deserves a commission. I asked which orders it actually brought in.",
+  "brief": [
+    {
+      "title": "Ask what's in the retail media number",
+      "summary": "Reported sales are useful. They're not the same as sales the campaign added."
+    },
+    {
+      "title": "Find the proof inside your creative",
+      "summary": "Use a pattern to choose a test, not to justify a budget increase."
+    },
+    {
+      "title": "Count who actually showed up",
+      "summary": "Separate ad-attributed event registrations from qualified attendees."
+    }
+  ],
+  "sections": [
+    {
+      "category": "Marketing Trends",
+      "title": "Ask three questions before renewing retail media",
+      "what": "IAB Europe’s buyer research highlights demand for reporting across online and offline channels, new-to-brand measures and incrementality. Google’s commerce reporting is one example of what a partner might see: totals by advertising partner, including attributed conversions and value, not a campaign-level breakdown of a partner’s account.",
+      "why": "A high reported return can include orders that would have happened anyway. A first-time buyer count also means different things if one retailer looks back 30 days and another looks back a year.",
+      "action": "Ask how orders and returns are counted, what makes a customer new to the brand, and what comparison could estimate extra sales. If only the first answer is available, use the report to investigate, not as the sole reason to renew.",
+      "visual": [
+        "Reported return | New-buyer lookback | Incremental sales test"
+      ],
+      "sources": [
+        {
+          "title": "IAB Europe · Retail and commerce media guide (checked Dec 16)",
+          "url": "https://iabeurope.eu/knowledge_hub/101-guide-to-retail-commerce-media/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "IAB Europe · Retail media buyer survey (checked Dec 16)",
+          "url": "https://iabeurope.eu/iab-europes-latest-retail-media-report-reveals-growing-gap-between-buyer-expectations-and-measurement-capabilities/",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Google Ads Help · Commerce media reports (checked Dec 16)",
+          "url": "https://support.google.com/google-ads/answer/18730181?hl=en-GB",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "AI & Paid Media",
+      "title": "Let a creative pattern earn a test",
+      "what": "Meta’s Ads Creative Studio groups and analyzes creative to help advertisers identify patterns and plan iterations.",
+      "why": "A style that appears in several winning ads may simply have had the better offer, larger budget or more time to deliver. The grouping identifies a candidate, not a winner.",
+      "action": "Pick two patterns from an eligible account. Compare campaigns with similar offers, audiences and delivery periods. Then take one promising difference into a test that keeps the other ingredients fixed.",
+      "visual": [
+        "Pattern → Check the setup → Test one difference"
+      ],
+      "sources": [
+        {
+          "title": "Meta · Ads Creative Studio (checked Dec 16)",
+          "url": "https://business-auth.facebook.com/business/tools/ads-creative-studio",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "Don't count a sponsored view as an organic recommendation",
+      "what": "OpenAI says ads in ChatGPT are separate from its answers and do not influence them. Its advertising and privacy pages describe the paid experience separately from the answer itself.",
+      "why": "A campaign can buy paid distribution without changing how often a brand comes up in an answer. Putting those metrics in one visibility number makes it hard to learn what changed.",
+      "action": "In the weekly report, keep one row for paid performance and a separate row for organic mentions on a fixed set of non-branded prompts. Record the sampling date and avoid taking changes in mentions as evidence that ads caused them.",
+      "visual": [
+        "Paid impressions ≠ Organic answer mentions"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI · Ads and privacy controls (checked Dec 16)",
+          "url": "https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "OpenAI · Advertise in ChatGPT (checked Dec 16)",
+          "url": "https://openai.com/ads/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "Search Watch",
+      "title": "Keep the recommendation, the visit and the sale separate",
+      "what": "Similarweb and NIQ announced a collaboration combining digital behaviour data with retail intelligence. Similarweb’s recap described an initial U.S. facial skincare focus on ChatGPT. That is the announced scope, not confirmation of live Canadian or cross-category coverage.",
+      "why": "Getting mentioned in an answer, getting a visit, and making a sale are three different outcomes. A change in one does not prove a change in the others.",
+      "action": "Choose one category. Sample the same prompts each week, check identifiable referral sessions, then log completed orders separately. If traffic or orders cannot be tied to a source, label that column unknown rather than filling it with an estimate.",
+      "visual": [
+        "Mention ≠ Visit ≠ Verified order"
+      ],
+      "sources": [
+        {
+          "title": "Similarweb and NIQ · Commerce measurement announcement (checked Dec 16)",
+          "url": "https://ir.similarweb.com/news-events/press-releases/detail/159/niq-and-similarweb-advance-agentic-commerce-measurement-for-the-ai-shopping-era",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Similarweb · Pulse recap and initial coverage (checked Dec 16)",
+          "url": "https://www.similarweb.com/blog/insights/ai-news/similarweb-pulse-event-recap/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "The Idea to Steal",
+      "title": "Put your return terms where the decision gets made",
+      "what": "Google Merchant Center lets merchants provide return policy information for shoppers and supports policy exceptions. That gives a store another place to check against the terms on its own site.",
+      "why": "A clear return window is persuasive only if it applies to the product in front of the shopper. A generic promise can hide a final-sale exception or return shipping fee.",
+      "action": "Pick one product. Check the item page, checkout and merchant listing for the same return window, fee and exception. Fix the mismatch nearest the purchase first.",
+      "visual": [
+        "Item page = Checkout = Merchant listing"
+      ],
+      "sources": [
+        {
+          "title": "Google Merchant Center · Set up return policies (checked Dec 16)",
+          "url": "https://support.google.com/merchants/answer/10220642",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Save a baseline before moving Display into Demand Gen",
+      "what": "Google’s December 11 update explains its Display-to-Demand Gen transition. Demand Gen channel controls let advertisers select the Google Display Network, alongside other supported channels.",
+      "why": "If inventory, bid target and the primary conversion change on the same day, a before-and-after chart cannot show which change mattered.",
+      "action": "For a campaign affected by the transition, note the original network, bid target, primary conversion and a matured weekly baseline. If the objective is a like-for-like transition, verify Display is selected where applicable and leave bidding unchanged for the comparison.",
+      "visual": [
+        "Original inventory + outcome + bid target → First comparable check"
+      ],
+      "sources": [
+        {
+          "title": "Google · Display-to-Demand Gen update",
+          "url": "https://blog.google/products/ads-commerce/google-display-ads-demand-gen/",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Google Ads Help · Demand Gen channel controls (checked Dec 16)",
+          "url": "https://support.google.com/google-ads/answer/15973205",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Test visible proof against the same claim in words",
+      "what": "Meta’s A/B testing tools let advertisers compare variations of a creative. Use the feature to test how the same promise is presented, rather than replacing the whole pitch.",
+      "why": "A clickier ad is not necessarily bringing people who want the product. A side-by-side use demonstration can make it easier to learn whether seeing the result matters.",
+      "action": "Compare a visible demonstration with a text-only statement of the same claim. Keep the offer, audience and landing page fixed, and choose purchase or a qualified action before the test. Use click-through to diagnose, not to declare the winner.",
+      "visual": [
+        "Same claim: See it happen vs. Read the words"
+      ],
+      "sources": [
+        {
+          "title": "Meta · A/B testing ads (checked Dec 16)",
+          "url": "https://business.facebook.com/business/measurement/ab-testing",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Report cost per qualified attendee, not just signup",
+      "what": "LinkedIn’s Event Ad metrics distinguish attributed registrations from other event engagement measures. A registration alone does not establish that the person joined or matched the target audience.",
+      "why": "A campaign that fills a form cheaply can still leave the event short of the people Sales wants to meet.",
+      "action": "Define qualification before launch. Where a permitted match is possible, compare paid registrations with actual attendance for that event. Otherwise show paid registrations and total attendance separately, without assigning all attendance to ads.",
+      "visual": [
+        "Illustrative: $600 ÷ 40 paid signups = $15; $600 ÷ 12 verified qualified paid attendees = $50."
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn · Event Ad metrics (checked Dec 16)",
+          "url": "https://www.linkedin.com/help/lms/answer/a9669041",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "Spend 15 minutes checking one partner metric",
+      "what": "Pick one paid partner’s headline number and write down what it includes, what it leaves out and which decision it can safely support.",
+      "why": "That small note gives someone else a way to use the metric without mistaking it for something stronger.",
+      "action": "Spend five minutes reading the definition, five minutes checking it against a real order or lead, and five minutes recording the decision. If returns are not yet reflected, you might use the number to investigate listings but not to renew the buy.",
+      "visual": [
+        "Counts | Excludes | Safe decision"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help · Commerce media reports (checked Dec 16)",
+          "url": "https://support.google.com/google-ads/answer/18730181?hl=en-GB",
+          "date": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "research": "This edition cites 13 distinct primary sources. A checked date is not a publication date. Vendor capabilities and announced coverage are not independent proof of outcomes. Examples and test ideas are editorial suggestions."
+}
