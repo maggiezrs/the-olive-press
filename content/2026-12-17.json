@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-17",
+  "label": "Make the next click count",
+  "joke": "My campaign asked for a holiday bonus. I told it to bring a qualified lead to the office party first.",
+  "brief": [
+    {
+      "title": "Audit the destination",
+      "summary": "New AI Max reporting controls make it easier to inspect where ads send people."
+    },
+    {
+      "title": "Separate visibility from value",
+      "summary": "Google’s AI search report measures exposure and clicks, not revenue."
+    },
+    {
+      "title": "Prepare for conversations",
+      "summary": "A sponsored agent needs accurate answers before it needs more traffic."
+    }
+  ],
+  "sections": [
+    {
+      "category": "AI & Paid Media",
+      "title": "Follow the AI Max click all the way to the offer",
+      "what": "December 15 reporting quotes Google’s ads liaison describing new campaign filters, live destination links in reports and a tracking-suffix warning rolling out this week. Google’s help explains that final URL expansion can select a relevant landing page.",
+      "why": "Automation can find a relevant page that nevertheless lacks the offer or conversion tracking. The new controls are an audit opportunity, not evidence of better performance.",
+      "action": "Inspect five expanded URLs in an eligible campaign. Verify offer, mobile experience and attribution parameters; test tracking before changing it. Record qualified conversions by destination.",
+      "visual": [
+        "Search intent → Actual landing page → Verified outcome"
+      ],
+      "sources": [
+        {
+          "title": "Search Engine Journal · AI Max workflow updates",
+          "url": "https://www.searchenginejournal.com/google-ads-adds-ai-max-filters-a-final-url-suffix-banner/601690/",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Google Ads Help · AI Max (checked Dec 17)",
+          "url": "https://support.google.com/google-ads/answer/15910187",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "Analytics",
+      "title": "Give AI search visibility its own row",
+      "what": "Google announced its Generative AI pages report on December 10; December 16 industry reporting describes broader availability. It uses linked Search Console data to show organic AI search impressions, clicks and CTR by page, device or country.",
+      "why": "The report does not combine these metrics with sessions or key events. Treating a page’s total revenue as AI-attributed revenue would overstate what is known.",
+      "action": "Link Search Console if appropriate. Compare two pages with similar intent, then review their overall landing-page conversion performance separately. Label the latter as all-channel or applicable segment, not AI-attributed.",
+      "visual": [
+        "AI impressions → AI clicks | Separate: landing-page outcomes"
+      ],
+      "sources": [
+        {
+          "title": "Google Analytics · December 10 release",
+          "url": "https://support.google.com/analytics/answer/9164320?hl=en",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Google Analytics · Generative AI report (checked Dec 17)",
+          "url": "https://support.google.com/analytics/answer/19061024?hl=en",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Search Engine Roundtable · December 16 recap",
+          "url": "https://www.seroundtable.com/recap-12-16-2026-42779.html",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "Give your sponsored agent a customer-service rehearsal",
+      "what": "December 11 reporting describes shareable Business Agent links, a conversational ad layout and in-chat product feed management. OpenAI’s setup guide confirms eligible advertisers can build and test agents; ads do not influence ChatGPT answers.",
+      "why": "A conversation can resolve purchase objections, but a wrong answer about availability or returns can undo that value. Availability varies by account.",
+      "action": "Before enabling agent chats, test ten ordinary customer questions against current policies. Record accuracy and escalation needs. Track qualified website outcomes separately from chats where measurement permits.",
+      "visual": [
+        "Question → Accurate answer → Useful next step"
+      ],
+      "sources": [
+        {
+          "title": "Search Engine Land · Business Agent updates",
+          "url": "https://searchengineland.com/chatgpt-ads-expands-business-agents-and-simplifies-product-feed-management-504215",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "OpenAI · Business Agent setup (checked Dec 17)",
+          "url": "https://help.openai.com/en/articles/20001651-setting-up-a-business-agent-in-ads-manager",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "Marketing Trends",
+      "title": "Turn next-year predictions into testable hypotheses",
+      "what": "A December 16 Search Engine Land opinion article offers eleven predictions for SEO, search and AI in 2027. These are forecasts, not established outcomes.",
+      "why": "A planning document should distinguish a plausible future from a measured change in customer behavior. Otherwise a prediction can become an unjustified budget decision.",
+      "action": "Choose one forecast relevant to your business. Write a measurable leading indicator, a monthly review date and a threshold that would justify a small experiment rather than a wholesale budget move.",
+      "visual": [
+        "Forecast → Observable signal → Decision threshold"
+      ],
+      "sources": [
+        {
+          "title": "Search Engine Land · 2027 predictions (opinion)",
+          "url": "https://searchengineland.com/predictions-seo-search-ai-2027-504412",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "The Idea to Steal",
+      "title": "Make the product recognizable in a glance",
+      "what": "Merchant Center supports a separate short title for visual formats including Demand Gen and certain Performance Max placements. Its guidance recommends putting important product details first.",
+      "why": "A shopper scanning a mobile feed may miss a distinguishing attribute buried at the end. Shortening copy should preserve product identity, not introduce a new claim.",
+      "action": "Choose five products and draft concise titles that retain their distinguishing attributes. Preview them on mobile and compare qualified traffic and sales over a comparable period.",
+      "visual": [
+        "Example: Waterproof hiking jacket — women's vs. a long generic product name"
+      ],
+      "sources": [
+        {
+          "title": "Merchant Center · Short title (checked Dec 17)",
+          "url": "https://support.google.com/merchants/answer/11551083",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Use Experiment Center to isolate a bidding change",
+      "what": "Google’s Experiment Center separates A/B experiments from lift studies. The former compares campaign variations; the latter estimates causal impact using an eligible control group.",
+      "why": "A bidding experiment can tell you which configuration performs better without necessarily proving the campaign generates incremental demand.",
+      "action": "For an eligible campaign, test one bidding change while keeping creative and conversion definitions stable. Choose a mature conversion window and evaluate cost per qualified outcome.",
+      "visual": [
+        "A: current bidding | B: one change | Same outcome definition"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads · Experiment Center (checked Dec 17)",
+          "url": "https://support.google.com/google-ads/answer/16856494?hl=en_US_US",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Use Conversion Lift before expanding a retargeting budget",
+      "what": "Meta’s measurement guidance describes randomized Conversion Lift tests for estimating outcomes caused by advertising.",
+      "why": "Retargeting can receive credit for customers who were already likely to buy. Incremental acquisition cost can differ from attributed CPA.",
+      "action": "If eligible and adequately powered, plan a lift study with a defined purchase outcome and sufficient duration. Compare incremental cost with contribution margin; do not infer lift from ordinary attribution.",
+      "visual": [
+        "Illustrative: $1,000 / 20 incremental orders = $50 incremental CPA"
+      ],
+      "sources": [
+        {
+          "title": "Meta · Measurement solutions (checked Dec 17)",
+          "url": "https://business.facebook.com/business/measurement",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Import the outcome Sales actually values",
+      "what": "LinkedIn supports imported conversions from external sources including servers, partners and CSV files. Its conversion tracking tools support reporting on valuable customer actions.",
+      "why": "A low-cost lead can be expensive if few leads become qualified opportunities.",
+      "action": "With appropriate consent and data handling, configure a distinct qualified-lead conversion, confirm signal status and compare cost per qualified lead across matured cohorts. Avoid double-counting overlapping events.",
+      "visual": [
+        "Form submission → Qualified lead → Opportunity"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn · Imported conversions (checked Dec 17)",
+          "url": "https://business.linkedin.com/advertise/ads/conversion-tracking",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "LinkedIn · Conversion tracking FAQs (checked Dec 17)",
+          "url": "https://www.linkedin.com/help/linkedin/answer/a420533",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "A 15-minute destination audit",
+      "what": "Choose one active campaign using automated destination selection, if available.",
+      "why": "A quick inspection can uncover an offer mismatch before it consumes more budget.",
+      "action": "Spend five minutes identifying destinations, five checking the offer and mobile page, and five documenting tracking and one correction to test. Do not change several variables at once.",
+      "visual": [
+        "5 min find + 5 min inspect + 5 min document"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads Help · AI Max (checked Dec 17)",
+          "url": "https://support.google.com/google-ads/answer/15910187",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "research": "Bounded research pass: 13 distinct cited sources, including official platform documentation and dated trade reporting. Checked dates identify access, not publication. Forecasts are opinion; test ideas and examples are editorial suggestions, not measured results."
+}
