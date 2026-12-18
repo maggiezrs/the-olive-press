@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-18",
+  "label": "Make every signal earn its keep",
+  "joke": "My Friday dashboard asked for a weekend off. I said yes, provided it stopped counting every click as a promotion.",
+  "brief": [
+    {
+      "title": "Measure beyond the agent",
+      "summary": "A reported gap in conversational commerce measurement calls for caution."
+    },
+    {
+      "title": "Creative with a purpose",
+      "summary": "New AI video tools make variations easier; keep product truth and a clear hypothesis."
+    },
+    {
+      "title": "Lead quality first",
+      "summary": "Compare forms by qualified opportunities, not submissions alone."
+    }
+  ],
+  "sections": [
+    {
+      "category": "AI & Paid Media",
+      "title": "When the agent closes the sale, who gets the credit?",
+      "what": "December 17 reporting by The Keyword describes a measurement gap for sales completed within Meta’s Muse agent after an ad click. This is trade reporting, not an independently verified account-level result.",
+      "why": "A missing outcome is not necessarily a lost sale. Equally, a conversation is not proof of a purchase. Budget decisions need an observable business outcome.",
+      "action": "Ask your platform representative which agent events are available in your account. Reconcile attributable orders with CRM totals and mark unobservable outcomes separately.",
+      "visual": [
+        "Ad click → Agent interaction → Purchase (measurement may be incomplete)"
+      ],
+      "sources": [
+        {
+          "title": "The Keyword · December 17 social advertising news",
+          "url": "https://www.thekeyword.co/social",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "Creative Inspiration",
+      "title": "Give AI video one job at a time",
+      "what": "December 17 reporting summarized by storYNjin describes Meta Muse Video 2 generating multi-shot clips with audio and Google’s December Creative Drop creating assets from product images and landing pages.",
+      "why": "More variations can speed learning, but only if each version tests a meaningful proposition and accurately represents the product.",
+      "action": "Create two 15-second concepts with identical offer and CTA but different opening hooks. Check product fidelity, rights and captions before launch. Compare qualified visits and purchases.",
+      "visual": [
+        "Hook A vs Hook B → Same offer → Same outcome"
+      ],
+      "sources": [
+        {
+          "title": "storYNjin · December 18 creative news digest",
+          "url": "https://beginswithstory.com/intel/2026-12-18",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "The Keyword · December 17 social advertising news",
+          "url": "https://www.thekeyword.co/social",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "Marketing Trends",
+      "title": "Build a channel plan that survives a feed redesign",
+      "what": "PPC Land reports the EU fined TikTok €1.91 billion over addictive design. The regulatory decision is not evidence of a change in advertiser CPM or conversion rates.",
+      "why": "Changes to viewing behavior could affect inventory and attention; the magnitude and timing are uncertain.",
+      "action": "For EU campaigns, record current reach, frequency, CPM and qualified acquisition cost. Test a comparable short-form creative on a second channel before moving material budget.",
+      "visual": [
+        "Baseline → Monitor → Small diversification test"
+      ],
+      "sources": [
+        {
+          "title": "PPC Land · EU TikTok decision",
+          "url": "https://ppc.land/eu-fines-tiktok-eur1-91bn-for-addictive-design-as-newsweek-sues-openai/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "Paid Search",
+      "title": "Treat a partner badge as a starting point",
+      "what": "December 17 PPC Land reporting discusses Google Partners certification requirements and criticism of their usefulness.",
+      "why": "Certification can demonstrate familiarity with platform concepts, but cannot establish whether an agency can grow profitable sales.",
+      "action": "Ask an agency for a redacted experiment plan, a measurement audit and an example of a decision based on margin rather than clicks.",
+      "visual": [
+        "Credential + evidence of execution + business outcomes"
+      ],
+      "sources": [
+        {
+          "title": "PPC Land · Google Partners requirements",
+          "url": "https://ppc.land/google-partners-50-of-strategists-must-pass-exams-critics-call-pointless/",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "A credit is not a business case",
+      "what": "OpenAI’s advertising page currently advertises a $500 credit after $500 spend for new advertisers, with an offer ending December 31. Check eligibility and terms before committing.",
+      "why": "A temporary subsidy can make a pilot look cheaper than its steady-state economics. It does not establish that the channel works for your business.",
+      "action": "If eligible, define a capped pilot and a qualified outcome. Report gross media cost per outcome alongside net cost after credit; evaluate repeatability without the subsidy.",
+      "visual": [
+        "Illustration: $500 spend / 10 outcomes = $50 gross CPA"
+      ],
+      "sources": [
+        {
+          "title": "OpenAI · Advertise in ChatGPT (checked Dec 18)",
+          "url": "https://openai.com/ads/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "The Idea to Steal",
+      "title": "Give branded search a companion chart",
+      "what": "Older June 24 Search Engine Land guidance discusses measuring paid social’s influence on paid search.",
+      "why": "A social campaign can stimulate demand that later appears as branded search. Attribution alone does not prove that effect.",
+      "action": "Plot branded search volume and paid social spend by week; annotate promotions and seasonality. Use a controlled geographic test if feasible before claiming causality.",
+      "visual": [
+        "Social exposure → Search demand → Qualified outcome"
+      ],
+      "sources": [
+        {
+          "title": "Search Engine Land · Measuring paid social impact on search",
+          "url": "https://searchengineland.com/measure-paid-social-impact-paid-search-performance-480936",
+          "date": "2026-06-24"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Lead form assets: qualify before you collect",
+      "what": "Google requires eligible advertisers using lead forms to have a privacy policy and meet policy requirements.",
+      "why": "A shorter journey can increase submissions but may also attract low-intent enquiries.",
+      "action": "For an eligible campaign, test a lead form against the existing landing-page path with comparable intent. Confirm consent and CRM routing. Compare cost per qualified lead after the same follow-up window.",
+      "visual": [
+        "Spend / qualified leads, not just form fills"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads · Lead form requirements (checked Dec 18)",
+          "url": "https://support.google.com/adspolicy/answer/9472930/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Instant forms: optimize toward conversion leads",
+      "what": "Meta documents a conversion-leads performance goal using Conversions API for CRM, alongside lead-volume optimization.",
+      "why": "A CRM feedback signal can help distinguish a valuable enquiry from an inexpensive submission; results depend on signal quality.",
+      "action": "If eligible, validate CRM event mapping and consent, then test the quality goal against the existing volume goal. Compare qualified lead rate and cost per opportunity.",
+      "visual": [
+        "Instant form → CRM qualification → Feedback signal"
+      ],
+      "sources": [
+        {
+          "title": "Meta · Lead ads with forms (checked Dec 18)",
+          "url": "https://www.secure.facebook.com/business/ads/ad-objectives/lead-generation/lead-ads-with-forms?_rdc=2",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Lead Gen Forms: test one qualifying question",
+      "what": "LinkedIn offers prefilled professional profile fields and CRM integrations for Lead Gen Forms.",
+      "why": "Prefill reduces friction, but a relevant question can help sales prioritize enquiries.",
+      "action": "Test a short form against one with a single business-relevant qualifying question. Keep audience and offer stable; compare fill rate, qualified lead rate and opportunity cost.",
+      "visual": [
+        "Form fill rate × qualification rate = qualified share of clicks"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn · Lead Gen Forms (checked Dec 18)",
+          "url": "https://business.linkedin.com/advertise/ads/sponsored-content/lead-gen-ads",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "A 15-minute Friday signal audit",
+      "what": "Use the lead form reporting and CRM guidance above to review one campaign.",
+      "why": "The fastest useful improvement may be a clearer definition of success rather than a new campaign.",
+      "action": "Five minutes: list reported conversions. Five minutes: match a sample to CRM stages. Five minutes: flag one missing or duplicate signal and assign a correction. Do not change bidding until the signal is trustworthy.",
+      "visual": [
+        "5 min inventory + 5 min reconcile + 5 min next step"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads · Lead form requirements (checked Dec 18)",
+          "url": "https://support.google.com/adspolicy/answer/9472930/",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Meta · Lead ads with forms (checked Dec 18)",
+          "url": "https://www.secure.facebook.com/business/ads/ad-objectives/lead-generation/lead-ads-with-forms?_rdc=2",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "LinkedIn · Lead Gen Forms (checked Dec 18)",
+          "url": "https://business.linkedin.com/advertise/ads/sponsored-content/lead-gen-ads",
+          "date": "2026-12-18"
+        }
+      ]
+    }
+  ],
+  "research": "Bounded first pass: nine distinct cited sources, including official platform guidance and dated trade reporting. Checked dates identify access, not publication. Secondary reporting is labeled; examples and proposed tests are editorial suggestions, not observed results."
+}
