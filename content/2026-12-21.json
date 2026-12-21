@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-21",
+  "label": "Make the signal worth the spend",
+  "joke": "My marketing calendar asked for a holiday. I told it to submit a request with a measurable objective.",
+  "brief": [
+    {
+      "title": "AI intent meets privacy",
+      "summary": "Meta’s optional interest sharing makes consent and signal quality important."
+    },
+    {
+      "title": "Value over volume",
+      "summary": "Google lifecycle bidding expands; check customer classification before testing."
+    },
+    {
+      "title": "Visibility is not revenue",
+      "summary": "AI discovery and sponsored content need separate measurement."
+    }
+  ],
+  "sections": [
+    {
+      "category": "AI & Paid Media",
+      "title": "Intent signals need guardrails",
+      "what": "Axios reported December 19 that Meta is introducing optional interest sharing from Muse to Facebook and Instagram. The commercial impact is not yet established.",
+      "why": "Conversation-derived preferences could change discovery, but availability and consent matter more than speculation.",
+      "action": "Document current targeting settings and ask which signals are available before designing a small controlled test.",
+      "visual": [
+        "Consent → eligible signal → measured outcome"
+      ],
+      "sources": [
+        {
+          "title": "Axios · Muse interests",
+          "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "Paid Search",
+      "title": "Bid for the customer you actually want",
+      "what": "December 18 trade coverage describes expanded Google customer lifecycle goals, including high-value new customers in Shopping.",
+      "why": "Revenue alone can hide acquisition costs and repeat-purchase differences.",
+      "action": "Check new versus returning customer labels against CRM records. Test eligible lifecycle bidding with a fixed budget and compare new-customer contribution margin.",
+      "visual": [
+        "Customer status → bid goal → margin"
+      ],
+      "sources": [
+        {
+          "title": "Kimp · Weekly highlights",
+          "url": "https://www.kimp.io/kimps-picks-december-18th/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "Analytics",
+      "title": "Give Threads a quality baseline",
+      "what": "Today's Marketing reports IAS announced additional viewability and invalid traffic measurement for Threads feed ads on December 18.",
+      "why": "Delivery quality is useful context, not proof of incremental sales.",
+      "action": "Confirm account availability and compare placement-level viewability, invalid traffic and qualified acquisition cost before reallocating spend.",
+      "visual": [
+        "Impressions → valid exposure → qualified outcome"
+      ],
+      "sources": [
+        {
+          "title": "Today's Marketing · December 18 updates",
+          "url": "https://www.todays.marketing/news/this-week/",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "Marketing Trends",
+      "title": "Separate AI visibility from sales",
+      "what": "Business Insider reported publishers are offering sponsored content designed to improve brand representation in AI answers.",
+      "why": "A citation can be useful without producing a visit or purchase; paid visibility claims need independent checks.",
+      "action": "Record a fixed set of customer questions, brand mentions, citations and downstream enquiries before any sponsored-content pilot. Require clear disclosure.",
+      "visual": [
+        "Mention → citation → visit → enquiry"
+      ],
+      "sources": [
+        {
+          "title": "Business Insider · AI visibility sponsorship",
+          "url": "https://www.businessinsider.com/publishers-repitch-branded-content-ai-visibility-tool-2026-12",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "Plan the campaign before buying the inventory",
+      "what": "PPC Land reported December 19 that ChatGPT for Marketing launched December 18 with connections to marketing tools. Separately, OpenAI announced visual ad formats and expanded measurement in October; this is older guidance, not a new ad rollout.",
+      "why": "Campaign creation and ad placement are different capabilities. Connected workflows can speed preparation without proving advertising returns.",
+      "action": "Use approved brand assets to draft two concepts, then verify inventory eligibility and measurement options before a capped pilot.",
+      "visual": [
+        "Brief → approved creative → eligible placement → outcome"
+      ],
+      "sources": [
+        {
+          "title": "PPC Land · ChatGPT for Marketing",
+          "url": "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads/",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "OpenAI · Visual ads and measurement",
+          "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/?v=20261006",
+          "date": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "category": "The Idea to Steal",
+      "title": "Build a creative brief from real questions",
+      "what": "The new marketing workspace reported by PPC Land offers a reason to revisit how teams assemble campaign briefs.",
+      "why": "Customer objections can make creative more relevant than a generic product description.",
+      "action": "Select three anonymized sales questions and write a distinct hook for each. Keep the offer constant and compare qualified visits.",
+      "visual": [
+        "Question → hook → proof → CTA"
+      ],
+      "sources": [
+        {
+          "title": "PPC Land · ChatGPT for Marketing",
+          "url": "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads/",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Lead form assets: check the handoff",
+      "what": "Older official guidance requires eligible lead form advertisers to meet policy and privacy requirements.",
+      "why": "A lead is only useful if it reaches the right team with consent.",
+      "action": "Submit a test lead, verify CRM routing and compare qualified lead cost with landing-page leads over the same window.",
+      "visual": [
+        "Form → CRM → qualified lead"
+      ],
+      "sources": [
+        {
+          "title": "Google Ads · Lead form requirements (previously checked Dec 18)",
+          "url": "https://support.google.com/adspolicy/answer/9472930/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Conversion leads: audit CRM feedback",
+      "what": "Previously reviewed Meta guidance describes CRM feedback for conversion-lead optimization.",
+      "why": "Incorrect stage mapping can reward the wrong behavior.",
+      "action": "Check a sample of qualified and rejected leads against transmitted events before testing the quality goal.",
+      "visual": [
+        "CRM stage → event → optimization"
+      ],
+      "sources": [
+        {
+          "title": "Meta · Lead ads with forms (previously checked Dec 18)",
+          "url": "https://www.secure.facebook.com/business/ads/ad-objectives/lead-generation/lead-ads-with-forms?_rdc=2",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "Lead Gen Forms: measure the follow-up",
+      "what": "Previously reviewed LinkedIn guidance describes prefilled forms and CRM integrations.",
+      "why": "Low friction does not guarantee a useful sales conversation.",
+      "action": "Compare two offers with the same audience and form; track opportunity rate after an equal follow-up window.",
+      "visual": [
+        "Submission → contact → opportunity"
+      ],
+      "sources": [
+        {
+          "title": "LinkedIn · Lead Gen Forms (previously checked Dec 18)",
+          "url": "https://business.linkedin.com/advertise/ads/sponsored-content/lead-gen-ads",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "A 15-minute customer-value check",
+      "what": "Apply the lifecycle bidding guidance to one acquisition campaign.",
+      "why": "A reliable customer label is a prerequisite for a meaningful value test.",
+      "action": "Spend five minutes checking customer status, five comparing acquisition cost and contribution margin, and five documenting one measurement gap to fix before changing bids.",
+      "visual": [
+        "5 min classify + 5 min compare + 5 min fix"
+      ],
+      "sources": [
+        {
+          "title": "Kimp · Weekly highlights",
+          "url": "https://www.kimp.io/kimps-picks-december-18th/",
+          "date": "2026-12-18"
+        }
+      ]
+    }
+  ],
+  "research": "Bounded first pass: six distinct current or dated web sources cited, plus three previously reviewed official lead-form references (nine total). Secondary reporting is labeled; older guidance is distinguished from new developments. Proposed tests are editorial suggestions, not observed results."
+}
