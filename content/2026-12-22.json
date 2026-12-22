@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-22",
+  "label": "Make every experiment earn its place",
+  "joke": "My ad budget wanted a stocking stuffer. I gave it a control group.",
+  "brief": [
+    {
+      "title": "AI search is still evolving",
+      "summary": "New ad formats are reportedly being tested; distinguish experiments from available inventory."
+    },
+    {
+      "title": "Measure before and after",
+      "summary": "Meridian changepoints can help model changes in channel effectiveness."
+    },
+    {
+      "title": "Creative with a purpose",
+      "summary": "New video tools and CTV formats invite controlled tests, not automatic budget increases."
+    }
+  ],
+  "sections": [
+    {
+      "category": "AI & Paid Media",
+      "title": "AI search ads: watch the experiment, not the hype",
+      "what": "December 22 reporting summarizes Wall Street Journal coverage of Google testing ad formats within AI search responses and exploring additional measurement.",
+      "why": "These experiments could change how shoppers discover products, but blended reporting limits attribution and tests are not general availability.",
+      "action": "Record current search performance and ask your account representative what reporting is actually available. Avoid assigning incremental revenue to an unmeasured placement.",
+      "visual": [
+        "Exposure → qualified visit → sale"
+      ],
+      "sources": [
+        {
+          "title": "Search Engine Roundtable · AI search ad tests",
+          "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "category": "Measurement",
+      "title": "Stop averaging away your strategy changes",
+      "what": "PPC Land reports that Meridian now supports analyst-selected changepoints, allowing channel effects to differ across periods.",
+      "why": "A major creative or distribution change may make a single historical return estimate misleading. Model assumptions still need testing.",
+      "action": "Document one genuine strategy change and ask your analyst to compare models with and without that date; inspect uncertainty before reallocating.",
+      "visual": [
+        "Before → documented change → after"
+      ],
+      "sources": [
+        {
+          "title": "PPC Land · Meridian changepoints",
+          "url": "https://ppc.land/googles-ad-budget-model-can-now-tell-last-years-tv-from-this-years/",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "B2B Marketing",
+      "title": "Give television a job in the funnel",
+      "what": "December 20 coverage describes LinkedIn's platform-reported CTV results, including an Atlassian example of higher lower-funnel engagement.",
+      "why": "Vendor case studies are directional, not a guarantee of incremental pipeline. Video exposure and subsequent engagement are different outcomes.",
+      "action": "Define a reachable account cohort and compare qualified account engagement against a comparable unexposed group.",
+      "visual": [
+        "CTV exposure → account engagement → pipeline"
+      ],
+      "sources": [
+        {
+          "title": "Social Media Today · LinkedIn CTV",
+          "url": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "category": "Creative Technology",
+      "title": "More video, fewer interchangeable ads",
+      "what": "December 18 trade coverage describes Meta's new video model and planned integration with advertising tools, including sound-enabled clips.",
+      "why": "Production speed can reduce testing costs, but a larger asset library is not itself a business result.",
+      "action": "Prepare three distinct customer objections and one approved product demonstration for each. Confirm tool access and review generated claims before publishing.",
+      "visual": [
+        "Objection → demonstration → proof"
+      ],
+      "sources": [
+        {
+          "title": "PPC Land · Meta video models",
+          "url": "https://ppc.land/thirty-seconds-sound-included-metas-new-video-model-heads-for-ad-tools/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "Commerce",
+      "title": "Check the destination before January",
+      "what": "December 21 coverage notes Google's standalone Commerce Audiences policy takes effect January 18, 2027, requiring relevant ads on Google properties to lead to commerce partner domains.",
+      "why": "A destination mismatch could disrupt eligible campaigns even when creative is strong.",
+      "action": "Inventory campaigns using Commerce Audiences and confirm destination ownership with your commerce partner before the effective date.",
+      "visual": [
+        "Audience → eligible destination → checkout"
+      ],
+      "sources": [
+        {
+          "title": "Search Engine Roundtable · December 21 recap",
+          "url": "https://www.seroundtable.com/recap-12-21-2026-42807.html",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "category": "ChatGPT Ads Radar",
+      "title": "Build a plan that respects context",
+      "what": "December 21 trade reporting describes updated OpenAI ad policy restrictions around sensitive health, legal and financial conversations. Older November reporting also describes the planned January 1 retirement of Max Bid and Max CPC in favor of target-based options.",
+      "why": "Context eligibility and bidding transitions affect delivery; neither should be treated as a reason to target sensitive conversations.",
+      "action": "Review policy eligibility and current bidding settings in Ads Manager. For eligible campaigns, check actual conversion costs and signal quality before choosing targets.",
+      "visual": [
+        "Eligible context → valid event → realistic target"
+      ],
+      "sources": [
+        {
+          "title": "Search Engine Roundtable · OpenAI policy update recap",
+          "url": "https://www.seroundtable.com/recap-50.php",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Search Engine Roundtable · November bidding announcement",
+          "url": "https://www.seroundtable.com/openai-updates-chatgpt-ads-bidding-options-42470.html",
+          "date": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "category": "The Idea to Steal",
+      "title": "Make a before-and-after experiment ledger",
+      "what": "Meridian's changepoint feature highlights the value of recording meaningful strategy changes.",
+      "why": "A dated ledger makes performance shifts easier to investigate without assuming causation.",
+      "action": "Create four columns: date, change, expected outcome, confounders. Add the last three substantial campaign changes.",
+      "visual": [
+        "Date → hypothesis → evidence"
+      ],
+      "sources": [
+        {
+          "title": "PPC Land · Meridian changepoints",
+          "url": "https://ppc.land/googles-ad-budget-model-can-now-tell-last-years-tv-from-this-years/",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Google Ads",
+      "title": "Responsive search ads: audit flexible headlines",
+      "what": "December 16 reporting describes updated RSA documentation allowing a callout, site name or domain to appear as a headline; it is unclear whether this is a new behavior or documentation clarification.",
+      "why": "Assets written for one slot may read awkwardly in another. Pinning can constrain flexibility.",
+      "action": "Review callouts for standalone meaning and preview combinations. Reserve pinning for necessary wording and compare performance after changes.",
+      "visual": [
+        "Callout → headline preview → qualified conversion"
+      ],
+      "sources": [
+        {
+          "title": "Search Engine Roundtable · RSA flexibility",
+          "url": "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · Meta Ads",
+      "title": "Advantage+ creative: test a meaningful video variation",
+      "what": "Trade coverage describes planned integration of Meta's new generative models into Advantage+ creative and other ad tools.",
+      "why": "Automation can accelerate variations, but unapproved claims and inconsistent visuals can undermine trust.",
+      "action": "Where available, compare an approved original against a generated variation with the same offer and audience. Review sound, captions and claims; judge qualified acquisition cost.",
+      "visual": [
+        "Original → approved variation → outcome"
+      ],
+      "sources": [
+        {
+          "title": "PPC Land · Meta video models",
+          "url": "https://ppc.land/thirty-seconds-sound-included-metas-new-video-model-heads-for-ad-tools/",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "category": "Best Ad Practice · LinkedIn Ads",
+      "title": "CTV ads: pair reach with a measurable next step",
+      "what": "LinkedIn's December case-study coverage describes CTV used alongside other ad formats.",
+      "why": "A video impression alone cannot establish pipeline contribution.",
+      "action": "Test CTV alongside a consistent sponsored-content offer, keeping account cohorts comparable. Track account engagement and opportunity creation over an equal window.",
+      "visual": [
+        "CTV → sponsored content → opportunity"
+      ],
+      "sources": [
+        {
+          "title": "Social Media Today · LinkedIn CTV",
+          "url": "https://www.socialmediatoday.com/news/linkedin-shares-new-ctv-ad-stats/886392/",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "category": "One Thing to Try Today",
+      "title": "A 15-minute experiment ledger",
+      "what": "Apply the changepoint idea to a single active campaign.",
+      "why": "Documenting changes now helps distinguish holiday effects from deliberate interventions later.",
+      "action": "Spend five minutes listing recent changes, five identifying likely confounders, and five choosing one outcome and review date. Enjoy the rest of your coffee.",
+      "visual": [
+        "5 min changes + 5 min context + 5 min measurement"
+      ],
+      "sources": [
+        {
+          "title": "PPC Land · Meridian changepoints",
+          "url": "https://ppc.land/googles-ad-budget-model-can-now-tell-last-years-tv-from-this-years/",
+          "date": "2026-12-19"
+        }
+      ]
+    }
+  ],
+  "research": "Bounded first pass: eight distinct dated trade sources cited, including older November guidance explicitly labeled. The policy recap is secondary reporting; platform case studies and reported tests are not independent causal evidence. Proposed actions are editorial suggestions."
+}
